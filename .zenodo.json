@@ -17,5 +17,6 @@
     "susceptibility",
     "exposure"
   ],
-  "notes": "GitHub source repository: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. No Zenodo archive or DOI assigned. Additional software contributors and final manuscript review remain to confirm."
+  "notes": "Version 0.7.0 archived at https://doi.org/10.5281/zenodo.25098991, from GitHub commit 8d43f8c583d48913606981f90be8c5016e7e9ccd. The archive files remain unchanged. Current GitHub metadata may evolve separately. Final scientific manuscript review is separate from this software archive.",
+  "doi": "10.5281/zenodo.25098991"
 }

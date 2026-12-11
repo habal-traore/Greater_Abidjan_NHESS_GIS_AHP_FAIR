@@ -1,3 +1,5 @@
+Version 0.7.0 is now archived on Zenodo: https://doi.org/10.5281/zenodo.25098991. The checklist below is retained for future updates, the initial DOI assignment is complete.
+
 Current GitHub repository: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. The author authorised the initial public source deposit on 11 December 2026. The earlier preparation steps below are retained as a checklist for the final archival release. Repository creation and initial code publication are no longer pending.
 
 # After the initial public source deposit

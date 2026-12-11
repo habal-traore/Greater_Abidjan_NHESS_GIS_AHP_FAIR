@@ -5,8 +5,11 @@
   "public_source_deposit_authorised": true,
   "raw_inputs_bundled": false,
   "private_data_bundled": false,
-  "archival_DOI": null,
+  "archival_DOI": "10.5281/zenodo.25098991",
   "scientific_manuscript_coauthor_review_claimed": false,
   "historical_D8_cause_resolved": false,
-  "full_clean_machine_GIS_reconstruction_claimed": false
+  "full_clean_machine_GIS_reconstruction_claimed": false,
+  "doi": "10.5281/zenodo.25098991",
+  "zenodo_record": "https://zenodo.org/records/25098991",
+  "archived_GitHub_commit": "8d43f8c583d48913606981f90be8c5016e7e9ccd"
 }

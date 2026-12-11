@@ -1,0 +1,17 @@
+{
+  "doi": "10.5281/zenodo.25098991",
+  "doi_url": "https://doi.org/10.5281/zenodo.25098991",
+  "record_url": "https://zenodo.org/records/25098991",
+  "published": true,
+  "version": "0.7.0",
+  "archive_name": "NHESS_Greater_Abidjan_GIS_AHP_0.7.0_8d43f8c.zip",
+  "archive_sha256": "040b1322c46708d6ee8df0bea8b084102c4b0d5487a164314ec555ad89cb2c6d",
+  "archive_md5": "7f422b473f834d11c06f7135b48cb4cf",
+  "archive_bytes": 834809,
+  "archive_matches_published_GitHub_snapshot": true,
+  "verified_files": 237,
+  "archived_GitHub_commit": "8d43f8c583d48913606981f90be8c5016e7e9ccd",
+  "doi_resolves_http_status": 200,
+  "doi_resolves_to": "https://zenodo.org/records/25098991",
+  "source_data_published": false
+}

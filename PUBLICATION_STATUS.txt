@@ -1,4 +1,4 @@
 Initial public source-code deposit authorised on 11 December 2026.
 Repository: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR
 Version: 0.7.0
-Code, notebooks, configurations and metadata only. Raw data and individual survey records are excluded. No archival DOI assigned. Final manuscript review is separate from this source-code publication.
+Code, notebooks, configurations and metadata only. Raw data and individual survey records are excluded. Archived on Zenodo: https://doi.org/10.5281/zenodo.25098991. The archived source commit is 8d43f8c. Final manuscript review is separate from this source-code publication.

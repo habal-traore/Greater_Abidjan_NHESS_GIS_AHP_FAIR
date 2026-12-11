@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this software repository and pin the commit used. No archival DOI has been assigned."
+message: "Cite the Zenodo archive DOI for version 0.7.0. The archive preserves GitHub commit 8d43f8c."
 title: "Greater Abidjan: flood and landslide susceptibility and potential exposure - reproducibility software"
 type: software
 version: "0.7.0"
@@ -10,3 +10,4 @@ license: MIT
 # Software contributor list to confirm before release; do not infer code authorship from manuscript coauthorship.
 repository-code: "https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR"
 url: "https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR"
+doi: "10.5281/zenodo.25098991"

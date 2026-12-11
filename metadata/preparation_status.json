@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "version": "0.7.0",
   "published": true,
-  "doi": null,
+  "doi": "10.5281/zenodo.25098991",
   "full_GIS_replay": false,
   "private_data_included": false,
   "source_originals_modified": false,
@@ -21,5 +21,8 @@
   "package_refresh_complete_checks_pending": false,
   "current_version_checks": "metadata/package_refresh_checks_20261211.json",
   "repository_url": "https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR",
-  "publication_scope": "Initial public source-code deposit authorised by the author, not final manuscript submission or archival DOI"
+  "publication_scope": "Initial public source-code deposit authorised by the author, not final manuscript submission or archival DOI",
+  "archival_DOI": "10.5281/zenodo.25098991",
+  "zenodo_record": "https://zenodo.org/records/25098991",
+  "archived_GitHub_commit": "8d43f8c583d48913606981f90be8c5016e7e9ccd"
 }

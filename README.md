@@ -1,6 +1,6 @@
 # Greater Abidjan - NHESS GIS-AHP reproducibility software
 
-Public source deposit authorised on **11 December 2026**, version `0.7.0`. Repository: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. The source code is public. No archival DOI, FAIR certification or complete clean-machine GIS rerun is claimed.
+Public source deposit authorised on **11 December 2026**, version `0.7.0`. Repository: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. The source code is public. The versioned archive is available at [10.5281/zenodo.25098991](https://doi.org/10.5281/zenodo.25098991). No FAIR certification or complete clean-machine GIS rerun is claimed.
 
 Flood and landslide susceptibility and potential exposure are separate. ASF remains the adopted terrain source. Copernicus is a diagnostic comparison. Survey evaluation uses author-confirmed damage sites excluded from weight/score adjustment; presence-area integrals are not conventional ROC accuracy or landslide-initiation validation.
 
@@ -28,7 +28,7 @@ No raw data, personal survey responses, GPS coordinates, documentary record inve
 
 ## Release status and citation
 
-Original code/configurations: MIT. Original documentation: CC BY4.0. Third-party sources retain their terms. The initial code citation credits Habal Kassoum Traoré. Confirm any additional software contributors before a subsequent archival release. An archival DOI remains pending. Adopted frozen-input results were replayed locally in the same GIS environment. A clean-machine rerun and full historical raw-to-output reconstruction are not claimed. The initial GitHub source deposit is authorised. `CITATION.cff` supplies the actual repository URL. Zenodo metadata remain a preparation for a future archive, no DOI has been assigned.
+Original code/configurations: MIT. Original documentation: CC BY4.0. Third-party sources retain their terms. The initial code citation credits Habal Kassoum Traoré. Confirm any additional software contributors before a subsequent archival release. Version 0.7.0 is archived on Zenodo (https://doi.org/10.5281/zenodo.25098991). Adopted frozen-input results were replayed locally in the same GIS environment. A clean-machine rerun and full historical raw-to-output reconstruction are not claimed. The initial GitHub source deposit is authorised. `CITATION.cff` supplies the actual repository URL. Zenodo preserves the verified version 0.7.0 snapshot, with DOI 10.5281/zenodo.25098991.
 
 ## GIS replay update
 
@@ -38,7 +38,7 @@ Controlled ASF D8 follow-up: [flat-routing audit](docs/D8_FLAT_ANALYSIS_20261210
 
 ## Local-unit comparison update
 
-Notebook [39](notebooks/39_communal_susceptibility_comparison.ipynb) and [documentation](docs/COMMUNAL_COMPARISON_20261211.md) add separate flood/landslide area compositions from unchanged reference classes. The local GIS notebook was executed; class totals reconcile after explicit gap/overlap accounting. Generated outputs and source geometry remain external. The synthetic GIS partition test runs when optional GDAL/NumPy dependencies are available. No archival DOI is assigned.
+Notebook [39](notebooks/39_communal_susceptibility_comparison.ipynb) and [documentation](docs/COMMUNAL_COMPARISON_20261211.md) add separate flood/landslide area compositions from unchanged reference classes. The local GIS notebook was executed; class totals reconcile after explicit gap/overlap accounting. Generated outputs and source geometry remain external. The synthetic GIS partition test runs when optional GDAL/NumPy dependencies are available. The versioned archive is cited above.
 
 ## Workflow and observation-map update
 
@@ -56,8 +56,12 @@ Notebook [42](notebooks/42_hierarchical_workflow.ipynb) and [documentation](docs
 
 Notebooks [43](notebooks/43_study_area_editorial_revision.ipynb) and [44](notebooks/44_grouped_publication_figures.ipynb) provide the current study-area display revision and grouped criterion, susceptibility, local-unit and evaluation plates. Input examples and execution contracts are in [the final-figure guide](docs/FINAL_FIGURES_AND_RELEASE_20261211.md). Latest layout: 8 figure plates, 10 tables, 24-page two-column estimate. Editorial condensation does not change model outputs.
 
-The current initial public source package is version `0.7.0`. See [the FAIR map](docs/FAIR_MAP.md) and [publication checklist](docs/RELEASE_CHECKLIST.md). All raw spatial inputs, survey records and generated outputs remain external. The package does not promise open access to restricted inputs. Repository URL: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. No archive DOI or approval of the final scientific manuscript by the coauthors is asserted.
+The current initial public source package is version `0.7.0`. See [the FAIR map](docs/FAIR_MAP.md) and [publication checklist](docs/RELEASE_CHECKLIST.md). All raw spatial inputs, survey records and generated outputs remain external. The package does not promise open access to restricted inputs. Repository URL: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. The archive has a version DOI. Final scientific manuscript approval by the coauthors is not asserted.
 
 ## Cite and access
 
-Use the actual repository URL in CITATION.cff and pin the commit used for a reproduction. A future archival DOI will identify a reviewed immutable snapshot. The public source deposit does not publish private survey data or imply that remaining source licences have been resolved.
+Use the actual repository URL in CITATION.cff and pin the commit used for a reproduction. The Zenodo DOI identifies the fixed source snapshot at commit 8d43f8c. Later citation/metadata commits on GitHub do not alter that archive. The public source deposit does not publish private survey data or imply that remaining source licences have been resolved.
+
+## Archived version 0.7.0
+
+[Zenodo archive](https://doi.org/10.5281/zenodo.25098991) preserves the 237 public files from commit `8d43f8c583d48913606981f90be8c5016e7e9ccd`. Archive SHA256: `040b1322c46708d6ee8df0bea8b084102c4b0d5487a164314ec555ad89cb2c6d`. Current DOI-link metadata updates on GitHub are distinct from the archived source snapshot.

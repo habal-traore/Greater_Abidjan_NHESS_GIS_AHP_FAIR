@@ -16,8 +16,8 @@
   },
   {
     "path": ".zenodo.json",
-    "bytes": 897,
-    "sha256": "7fec5e17ee1f35bf17008a51c4445b5bb75b78f615b14be2dcd47e448a16f6ab"
+    "bytes": 1010,
+    "sha256": "a74dae18666dea9d6a2ede9b53eefabcdd2af228e825f0438a46c12bcc28813f"
   },
   {
     "path": "arcgispro/align_categorical_grid.py",
@@ -166,8 +166,8 @@
   },
   {
     "path": "CITATION.cff",
-    "bytes": 620,
-    "sha256": "5ec2cca62057737d2d61c81f3802faf3cff4076373fdac6c79993c9d52191d52"
+    "bytes": 653,
+    "sha256": "e0fa94e4b0631c10fce228e6163aaa64d795483da6ffbdfe84736fd3aaa6e801"
   },
   {
     "path": "config/communal_inputs.example.json",
@@ -391,8 +391,8 @@
   },
   {
     "path": "docs/FAIR_MAP.md",
-    "bytes": 1643,
-    "sha256": "c74dc8fc2c246a7e7ab9e74c1779e2faee1dcf57827f7e2a89516fef34243291"
+    "bytes": 1675,
+    "sha256": "b737763f5e5596b14c76d9c094a1d5ee3fa7f4116a735b0b7fa472a1db1b4303"
   },
   {
     "path": "docs/FINAL_FIGURES_AND_RELEASE_20261211.md",
@@ -416,8 +416,8 @@
   },
   {
     "path": "docs/RELEASE_CHECKLIST.md",
-    "bytes": 2022,
-    "sha256": "04073732dcc98370656aa1aa824e6ddcafcaf60d296eb6599632263e56f35658"
+    "bytes": 2197,
+    "sha256": "d0a763780a2889e3865057fd577a33a1a39ee84de24d930646dd0c121bfa7ca8"
   },
   {
     "path": "docs/STUDY_AREA_NOTEBOOK.md",
@@ -496,8 +496,8 @@
   },
   {
     "path": "metadata/github_publication.json",
-    "bytes": 428,
-    "sha256": "8b9ddb799d9c8c3da8657c69261636e87f2f55fbeb5e33bd4b00a35afa574c2f"
+    "bytes": 615,
+    "sha256": "56daac05cb9a56988dfc2969201d669d0ce64e2395638ff9abc2ad4f33a96ab6"
   },
   {
     "path": "metadata/grouped_assets_preparation_20261211.json",
@@ -541,8 +541,8 @@
   },
   {
     "path": "metadata/preparation_status.json",
-    "bytes": 991,
-    "sha256": "78c905ba4d5940eb4af5f0cd3ee78df349cec70f1d93992d19300490095faf58"
+    "bytes": 1187,
+    "sha256": "309a9fb286ddd0cec6e297b108b281475d718907ed4c4b8e61da101cad583f69"
   },
   {
     "path": "metadata/public_boundary.json",
@@ -593,6 +593,11 @@
     "path": "metadata/workflow_registry.json",
     "bytes": 16651,
     "sha256": "ef7f439b3e63a19ffaaa2bd814c5219010f906e0c3ba2f8a15291aea51b601be"
+  },
+  {
+    "path": "metadata/zenodo_archive_20261211.json",
+    "bytes": 709,
+    "sha256": "341566e2ab95cddc1381132998466e1373232769ed8b048ddc88c358e3b6b65b"
   },
   {
     "path": "notebooks/00_reproducibility_overview.ipynb",
@@ -826,13 +831,13 @@
   },
   {
     "path": "PUBLICATION_STATUS.txt",
-    "bytes": 362,
-    "sha256": "4e49f63d49dd89265a0abf666f00381a6cdbda6c0921d4ecdb806627cd223dab"
+    "bytes": 436,
+    "sha256": "18d8f72f9162e186f5058ccee6f95f23d48d8002c591a1b5c1f9e84954dc3333"
   },
   {
     "path": "README.md",
-    "bytes": 7261,
-    "sha256": "22f4bc3ee1bc601a7c865c0d0633d3a90ea945090d41488cd20922921204b0ac"
+    "bytes": 7843,
+    "sha256": "c10c774f9b007c49b4bf6759ef7008a606e90876fcc3dc61de3e8886436f8515"
   },
   {
     "path": "requirements-portable.txt",

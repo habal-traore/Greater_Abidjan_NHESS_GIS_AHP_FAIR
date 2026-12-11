@@ -9,4 +9,4 @@
 
 This is preparation, not a FAIR certification. Metadata and access routes may be public while underlying inputs remain restricted. The MIT code licence and CC BY 4.0 documentation licence do not cover third-party datasets, trained model weights or rights-pending outputs. Check DATA_ACCESS.md and the source-specific register before redistribution.
 
-The initial source repository is public at https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. No archival DOI is assigned. Archive a reviewed snapshot in a persistent repository, then use its actual DOI in the manuscript. Keep the restricted companion outside both Git and the archive.
+The initial source repository is public at https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. Version 0.7.0 is archived at https://doi.org/10.5281/zenodo.25098991. The archive was downloaded and compared byte-for-byte with the deposited GitHub snapshot. Keep the restricted companion outside both Git and the archive.
