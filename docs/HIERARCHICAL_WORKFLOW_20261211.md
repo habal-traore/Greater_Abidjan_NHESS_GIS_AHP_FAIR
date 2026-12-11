@@ -1,0 +1,5 @@
+# Hierarchical workflow visual revision
+
+Notebook 42 uses scripts/python/hierarchical_workflow.py and Matplotlib only; no source GIS geometry, observations or private manifest is needed. PDF, SVG and 300 dpi PNG are generated locally. Five graphic levels organise objective, assessment components, indicators, processing/outputs and observations/evaluation. These are layout levels, not a claim that observations are weighted AHP criteria.
+
+The reference supplied by the author inspired the horizontal hierarchy and grouped indicators. Text, connectors, alignment and colour families are rebuilt for the retained susceptibility/potential-exposure scope. Flood and landslide criteria remain separate; the population/assets branch uses overlays, and observations feed evaluation only. The existing scientific caveats and held-out-from-adjustment meaning are preserved. No new risk operator, kernel-density step, demographic-vulnerability weight or validation result is introduced. Notebook 40 now calls this renderer for its workflow; its map logic is unchanged.

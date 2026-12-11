@@ -1,0 +1,5 @@
+{
+  "records": "../../data/private/documentary_records_PRIVATE.json",
+  "public_output": "../../results/tables/crowd_chronology_new",
+  "private_output": "../../work/crowd_chronology_private_new"
+}

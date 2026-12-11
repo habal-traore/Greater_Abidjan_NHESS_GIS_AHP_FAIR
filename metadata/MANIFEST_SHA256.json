@@ -1,0 +1,1177 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 105,
+    "sha256": "23d770a9040a5293a0aaece76e4fc4a868ad7272378a2068603b3d46ff93a4ed"
+  },
+  {
+    "path": ".github/workflows/checks.yml",
+    "bytes": 451,
+    "sha256": "4a93c4524b9ae4602902395f40f7ac5ef24245d763e4145e5eb29cd3c19bbaa0"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 343,
+    "sha256": "c28b29b07eb22d70c7908ecd928afa8df63dcf52f1d0e14fe749aae5381a5e84"
+  },
+  {
+    "path": ".zenodo.json",
+    "bytes": 897,
+    "sha256": "7fec5e17ee1f35bf17008a51c4445b5bb75b78f615b14be2dcd47e448a16f6ab"
+  },
+  {
+    "path": "arcgispro/align_categorical_grid.py",
+    "bytes": 4189,
+    "sha256": "f6b883ae8c3bbaa2a7e015c2011b375909613240fcdea42aeb91d273dfa2811a"
+  },
+  {
+    "path": "arcgispro/audit_documentary_versions.py",
+    "bytes": 2786,
+    "sha256": "e1565d2eafb51615ccbd6ede7078521cec78335abbf3558f512cd4925a8710a1"
+  },
+  {
+    "path": "arcgispro/audit_grouped_flood_observation.py",
+    "bytes": 4338,
+    "sha256": "36d572d9761c1ec380ca2a9b918d512c5498336e5e2d32a8db1c08b7ddda8177"
+  },
+  {
+    "path": "arcgispro/audit_record_localities.py",
+    "bytes": 3609,
+    "sha256": "837b90de89c52ac04b430c10bebca190852f007393ac01d5ffaac8d4999edb98"
+  },
+  {
+    "path": "arcgispro/audit_site_anchor_distances.py",
+    "bytes": 4291,
+    "sha256": "37fdf5a378b3718ca19d1482e1b19eaec85c65d9051d29fd6bca14ad04d0f884"
+  },
+  {
+    "path": "arcgispro/audit_terrain_provenance.py",
+    "bytes": 5414,
+    "sha256": "0740411c2eecddd3a4ec0d4c35d11ebdae0cf88c9c77026aa1786c75b9affe7b"
+  },
+  {
+    "path": "arcgispro/audit_validation_support.py",
+    "bytes": 5950,
+    "sha256": "7cae71d328055e15d234aeb5d14d7bcf7c2fc628b02ce6b34b835a87079c3439"
+  },
+  {
+    "path": "arcgispro/build_flood_reference.py",
+    "bytes": 5533,
+    "sha256": "8c9c02ec7ffde8913f683673a5a3b1c44216b31cacb71d8c29e71d1f5127f1d0"
+  },
+  {
+    "path": "arcgispro/build_reference_susceptibility.py",
+    "bytes": 5179,
+    "sha256": "917610c14830393fa9b1a67a81b872e8cf61799594bfc56c8422e0bdcc84659b"
+  },
+  {
+    "path": "arcgispro/build_site_review_maps.py",
+    "bytes": 8278,
+    "sha256": "eb2ebaf0bc92059dfbbe3c8fd94734d564a3eef3ee33ed188259b0fba607852e"
+  },
+  {
+    "path": "arcgispro/compare_jrc_water_reference.py",
+    "bytes": 6464,
+    "sha256": "e168e1d08e3979c5f262d2bec6daea8da4f75506694a6de8639184de915d646e"
+  },
+  {
+    "path": "arcgispro/compare_observation_weighting.py",
+    "bytes": 6694,
+    "sha256": "7a62bb84b0cbec0ae405624968ce3266c7d06fcbc1144bd3281bb725010a44c9"
+  },
+  {
+    "path": "arcgispro/compare_population_on_domain.py",
+    "bytes": 4900,
+    "sha256": "6faf30394445ea8d68b6ec9369c766313e67525264df288692d0d69f0a167f14"
+  },
+  {
+    "path": "arcgispro/create_primary_domain.py",
+    "bytes": 2816,
+    "sha256": "aceed959a9b74e2c40d24ef904f3f058c60cf5821c6dcee411752a0b92756826"
+  },
+  {
+    "path": "arcgispro/diagnose_d8_flat_routing.py",
+    "bytes": 4687,
+    "sha256": "b219300b9ab015da6f96ab888a7c27186e07007351facc86e129749b574cc543"
+  },
+  {
+    "path": "arcgispro/exposure_building_records.py",
+    "bytes": 4943,
+    "sha256": "9622bc7bcba4127d08e080289cd1a18651420567d0372c5ea0176940b31415e2"
+  },
+  {
+    "path": "arcgispro/exposure_health_records.py",
+    "bytes": 4808,
+    "sha256": "c78f6c15dafc8f01a056871a89bc22aee08512ca2806e92b0e489d2073ebe8c4"
+  },
+  {
+    "path": "arcgispro/exposure_population_records.py",
+    "bytes": 4923,
+    "sha256": "3027c049374f83559b928de5b50e1ef0e3a55099f3e877f27050d489b4afe63c"
+  },
+  {
+    "path": "arcgispro/match_external_landmarks.py",
+    "bytes": 4785,
+    "sha256": "43a1a0e90a00322e7feee0403875073936c09449b1b98dde5b584e9436bd504d"
+  },
+  {
+    "path": "arcgispro/prepare_domain_review.py",
+    "bytes": 5462,
+    "sha256": "5a82e8f9234414026a8dbeb0de575f69d251ca47325c76e49494121cf87fdbe6"
+  },
+  {
+    "path": "arcgispro/presence_area_diagnostic.py",
+    "bytes": 5011,
+    "sha256": "00516d6637de3c355f192bb2c257af284baf548fb7cb77104a96475a703db4c8"
+  },
+  {
+    "path": "arcgispro/rebuild_adopted_terrain.py",
+    "bytes": 3009,
+    "sha256": "c8521ef245611a1d87e0d7a6b57588be6644aaea3b1471c30ec5519ff319e46a"
+  },
+  {
+    "path": "arcgispro/rebuild_landcover.py",
+    "bytes": 4895,
+    "sha256": "4117123541e11cb9301952e84535cc82eb99ea8b958ae179097166867450c0fd"
+  },
+  {
+    "path": "arcgispro/rebuild_network_distance.py",
+    "bytes": 5344,
+    "sha256": "e5d165ce3aa32ce74e556b161eec6de1d906c219d521e358c90dd90925f0355d"
+  },
+  {
+    "path": "arcgispro/reference_sensitivity.py",
+    "bytes": 5753,
+    "sha256": "7afc5ab046ee37590da2e575a003cc553ca361f6757152a0d221b13b28470415"
+  },
+  {
+    "path": "arcgispro/render_reference_map.py",
+    "bytes": 4069,
+    "sha256": "9be576e181e8a83c515c6e2b6e616a9e1f56da681619e87694bf1a4499dc5bdd"
+  },
+  {
+    "path": "arcgispro/render_revision_criteria.py",
+    "bytes": 6335,
+    "sha256": "f1284cb7cffe437846018b57be1db93a8e2c79ba26dfb3e643c84046a7dcb4e3"
+  },
+  {
+    "path": "arcgispro/render_revision_location.py",
+    "bytes": 5469,
+    "sha256": "ff73d00d7a413c7cd4c999904605e9e92dda8b5c62dbd3ef622d5d5820e9a559"
+  },
+  {
+    "path": "arcgispro/render_study_area_shapefiles.py",
+    "bytes": 15686,
+    "sha256": "47f5d72ef18b32db08d3fd17aa7f5ec8c1fdc904335afc3e0baffe3427928285"
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 620,
+    "sha256": "5ec2cca62057737d2d61c81f3802faf3cff4076373fdac6c79993c9d52191d52"
+  },
+  {
+    "path": "config/communal_inputs.example.json",
+    "bytes": 281,
+    "sha256": "8c35604fcf461799f8d56e9e23227e20bdec5de6d64f1506759065714292a5ac"
+  },
+  {
+    "path": "config/examples/anchor_role_inputs.example.json",
+    "bytes": 270,
+    "sha256": "1a8d06337415bbfb376a62622d3d39fa07dc69ebada53d96531cbd2ba6a109c5"
+  },
+  {
+    "path": "config/examples/author_concordance_inputs.example.json",
+    "bytes": 683,
+    "sha256": "1177aa83a5ff9568353bdcd0a666385a83d199f778dad8e331aa3ccc071b36f8"
+  },
+  {
+    "path": "config/examples/catnat_support_inputs.example.json",
+    "bytes": 325,
+    "sha256": "cfc043534e06d57e8afd0a3f61bbd9bc944109cc20b3518e090afc4e5b92e09e"
+  },
+  {
+    "path": "config/examples/crowd_chronology_inputs.example.json",
+    "bytes": 197,
+    "sha256": "137e7c3d7eb1788285655673eb2c34cf57a0a5212cc7841102e2a91fdefb822f"
+  },
+  {
+    "path": "config/examples/crowd_hazard_inputs.example.json",
+    "bytes": 302,
+    "sha256": "ffdd581ad4a03b1ada93cfc3ad8cdffe1366df5ecbecbcfcb9fd4fa110a5a95f"
+  },
+  {
+    "path": "config/examples/episode_review_inputs.example.json",
+    "bytes": 263,
+    "sha256": "90f883a97928229b2cbf743699ecf5f92d392330d88e49fc959d8971448ed5e6"
+  },
+  {
+    "path": "config/examples/evaluation_usage_inputs.example.json",
+    "bytes": 495,
+    "sha256": "053c8b2ae4f32f1f2e3977411fcef7a97a3eaed80f05d6b31657cb81b7132538"
+  },
+  {
+    "path": "config/examples/external_research_inputs.example.json",
+    "bytes": 149,
+    "sha256": "5d7166cbba512a9358e8ba276c19480093241019e01de6bb082fd618f03cee53"
+  },
+  {
+    "path": "config/examples/grouped_figure_inputs.example.json",
+    "bytes": 909,
+    "sha256": "118e99824e647d674213fd8fddfc12a9efb2cc8b3ae6429a8896b45413cddf25"
+  },
+  {
+    "path": "config/examples/grouped_flood_inputs.example.json",
+    "bytes": 530,
+    "sha256": "b64362a203e24271574c69a0ad4b4036db02d137198f658a9e6fc2b2bce011c8"
+  },
+  {
+    "path": "config/examples/landmark_inputs.example.json",
+    "bytes": 570,
+    "sha256": "312d202b609d9a13f84611b3f0fe7f8cbd2597806a977a6cf306f841c341207c"
+  },
+  {
+    "path": "config/examples/notice_omission_inputs.example.json",
+    "bytes": 314,
+    "sha256": "10535f6a470223849a2b5ea6f4255a2b9330109fa174097b4c232e47eb256dcf"
+  },
+  {
+    "path": "config/examples/observation_dependency_inputs.example.json",
+    "bytes": 547,
+    "sha256": "bff478cdad5db80c617b8641fb73cdc89d51f1e03bdfd997c8de0b168503cbc3"
+  },
+  {
+    "path": "config/examples/observation_weighting_inputs.example.json",
+    "bytes": 416,
+    "sha256": "603f7e0e1dd2c078d344d27c242a6311e76f7d4632069298c1a09ff36ddb1525"
+  },
+  {
+    "path": "config/examples/presence_area_inputs.example.json",
+    "bytes": 337,
+    "sha256": "c43b64b959b92c26f1e342fd33bc9f06d9ed308a3b56618ea6aeb4d0c7a09c1d"
+  },
+  {
+    "path": "config/examples/reconciliation_inputs.example.json",
+    "bytes": 352,
+    "sha256": "7cda430093cd192ccc682f14e4866d4bbb19310bf93d61d09d967598b84e3ef7"
+  },
+  {
+    "path": "config/examples/record_locality_inputs.example.json",
+    "bytes": 1655,
+    "sha256": "a22aa44d844eb57798abafcb1fac51e47d6ad0465fe7e18ea9c6c2ef44a9d16e"
+  },
+  {
+    "path": "config/examples/site_anchor_inputs.example.json",
+    "bytes": 2127,
+    "sha256": "59580d704e66b9aeba4178d6ccdfaead5b0daf19616734337ac94ccb41374d69"
+  },
+  {
+    "path": "config/examples/site_review_maps_inputs.example.json",
+    "bytes": 1704,
+    "sha256": "11cc359e83ec89f5329a7b145f7c2bc63b8083dd90b416197fd0fd7693604d1b"
+  },
+  {
+    "path": "config/examples/source_versions_inputs.example.json",
+    "bytes": 374,
+    "sha256": "9f443a960454fa3b33c0175bb788ee6463f08232348da12bcdeca8e34c560f39"
+  },
+  {
+    "path": "config/examples/study_area_editorial_inputs.example.json",
+    "bytes": 285,
+    "sha256": "7430c366e096516a9c776371b64665cdbc8b3169013c1b0f47cb0f0c7933fbb9"
+  },
+  {
+    "path": "config/examples/study_area_inputs.example.json",
+    "bytes": 534,
+    "sha256": "f41a23f68cc7680fddfa184f5a562055ca602733744c9eb48624f4da35f9af6f"
+  },
+  {
+    "path": "config/examples/validation_inputs.example.json",
+    "bytes": 426,
+    "sha256": "47efd6f526903df537cfa09a918cfd00b490efa1ca536dd9f7d5f64ac674983e"
+  },
+  {
+    "path": "config/final/flood_reference_scoring.json",
+    "bytes": 3822,
+    "sha256": "074797419ea35502474f65e84e5fd25057de8bf6b1208e61d111c3e64590df70"
+  },
+  {
+    "path": "config/final/flood_scoring.json",
+    "bytes": 3822,
+    "sha256": "074797419ea35502474f65e84e5fd25057de8bf6b1208e61d111c3e64590df70"
+  },
+  {
+    "path": "config/final/landslide_scoring.json",
+    "bytes": 3266,
+    "sha256": "68ae33dba99fdabc0102e6975b680b7074ac3fe98f7fc60f71412a169d8b06d3"
+  },
+  {
+    "path": "config/final/landslide_weights.json",
+    "bytes": 985,
+    "sha256": "04810a6a6dfb95c73dcab2a265e81313c0ec4bf082cb909e8d676e0824e7abe7"
+  },
+  {
+    "path": "config/final/primary_domain.json",
+    "bytes": 1326,
+    "sha256": "6b59a37e39639334b7430101fd91dca13bdb20b7828b79ca7b77d28b465e5f45"
+  },
+  {
+    "path": "config/hypotheses/flood_exploratory_land_test_01.json",
+    "bytes": 1500,
+    "sha256": "178e616a25d3892b5940e98dcde62ccbcd0ffa8f6fc175d9cdcb83e562dd8270"
+  },
+  {
+    "path": "config/hypotheses/flood_scoring_rules_working.json",
+    "bytes": 3049,
+    "sha256": "5c886fc4b921395bcb2a6a2ac5033ee5da6d26595db2a94532b3ca181076e5cf"
+  },
+  {
+    "path": "config/hypotheses/flood_sensitivity_scenarios.json",
+    "bytes": 7251,
+    "sha256": "a935b6bdd12e084e768033b2ba574b08f7012feed79f276cbdcf24d80566a28f"
+  },
+  {
+    "path": "config/hypotheses/landslide_reconstruction_protocol.json",
+    "bytes": 1203,
+    "sha256": "9436ca842320a5f47e65547ff0734654eeee1c800e338cebb25b293f1d6c6322"
+  },
+  {
+    "path": "config/hypotheses/landslide_reference_scoring_candidate.json",
+    "bytes": 2977,
+    "sha256": "d45275f1cc88f9b72547e3959c6d7ad69338b19044f55f6b0df31818c6a8425d"
+  },
+  {
+    "path": "config/map_accessibility_style.json",
+    "bytes": 1319,
+    "sha256": "56d1ad65f3a89fbe741de93163e26e5be4b780d25477985498208b4de631e12c"
+  },
+  {
+    "path": "config/palette_render.example.json",
+    "bytes": 993,
+    "sha256": "546db9d7a9bdabeee0ef0f6ae2f69cc1c5f8956f9dea32a9542bc34e2ecc68b6"
+  },
+  {
+    "path": "config/workflow_observations.example.json",
+    "bytes": 444,
+    "sha256": "dc0f06d77ecaf34f2c79f6e14d14b48c12748b4a1e23caf0ab2c4343252afb85"
+  },
+  {
+    "path": "config/workspace.example.json",
+    "bytes": 1158,
+    "sha256": "b0b83b05692297cc1661eab4aad45649a408b2d2b3fc25c514f859b71d1afee6"
+  },
+  {
+    "path": "data/derived/README.txt",
+    "bytes": 192,
+    "sha256": "55502c7f38110f1ca3ca4cc9828612765dfc0233d32cfad42d0aee6a727bdb63"
+  },
+  {
+    "path": "data/raw/README.txt",
+    "bytes": 192,
+    "sha256": "55502c7f38110f1ca3ca4cc9828612765dfc0233d32cfad42d0aee6a727bdb63"
+  },
+  {
+    "path": "data/restricted/README.txt",
+    "bytes": 192,
+    "sha256": "55502c7f38110f1ca3ca4cc9828612765dfc0233d32cfad42d0aee6a727bdb63"
+  },
+  {
+    "path": "docs/COMMUNAL_COMPARISON_20261211.md",
+    "bytes": 1763,
+    "sha256": "a2e2e4813c5e25ad0a163caa9a258989b4897c5c8d9e845ede55a7e91dc96132"
+  },
+  {
+    "path": "docs/D8_FLAT_ANALYSIS_20261210.md",
+    "bytes": 2167,
+    "sha256": "dc8b1325a5dfbf31743e20dcdeae048377edb59eb047b30a322906f0503ac92c"
+  },
+  {
+    "path": "docs/DATA_ACCESS.md",
+    "bytes": 1677,
+    "sha256": "de0e2e7f512d08f894217f803d5ee8ee363a1f05003db9bcd303c77744840a32"
+  },
+  {
+    "path": "docs/FAIR_MAP.md",
+    "bytes": 1643,
+    "sha256": "c74dc8fc2c246a7e7ab9e74c1779e2faee1dcf57827f7e2a89516fef34243291"
+  },
+  {
+    "path": "docs/FINAL_FIGURES_AND_RELEASE_20261211.md",
+    "bytes": 2821,
+    "sha256": "eded89fd7505054fa7060528fb2fb75ff1337e1a872a3c3d570ce4563e0a3eac"
+  },
+  {
+    "path": "docs/GIS_REPLAY_20261210.md",
+    "bytes": 4327,
+    "sha256": "5b3fd6551a97477d377e8175fd23f454774766e82d0d95abeaf109874c34b2b0"
+  },
+  {
+    "path": "docs/HIERARCHICAL_WORKFLOW_20261211.md",
+    "bytes": 1061,
+    "sha256": "a33ca59a0a66a7b3059e51f37f731f38289aabfb67a38e831a489278c9597c3e"
+  },
+  {
+    "path": "docs/PALETTES_ACCESSIBILITY_20261211.md",
+    "bytes": 2789,
+    "sha256": "d230294b5e140f824c9cbf2fbf7e46a949a8643675333a88a4a8521a2f536b56"
+  },
+  {
+    "path": "docs/RELEASE_CHECKLIST.md",
+    "bytes": 2022,
+    "sha256": "04073732dcc98370656aa1aa824e6ddcafcaf60d296eb6599632263e56f35658"
+  },
+  {
+    "path": "docs/STUDY_AREA_NOTEBOOK.md",
+    "bytes": 4113,
+    "sha256": "beb89d2840daf96e15e274f39576ec9daeb8c565661fbbe1c5d4b932454d4a78"
+  },
+  {
+    "path": "docs/TECHNICAL_EXECUTION_CHECK.md",
+    "bytes": 1232,
+    "sha256": "dad3b22e0acb0c9730c6bd6ee2a0a523b3381120877649f0d4bb28c54b76a864"
+  },
+  {
+    "path": "docs/THIRD_PARTY_EXPOSURE_DATA.md",
+    "bytes": 4478,
+    "sha256": "6d4eb3c2d175e7dbe7244d6f3e66b3160dfc84b719180d6fddfadaa1baf8e6cb"
+  },
+  {
+    "path": "docs/WORKFLOW_OBSERVATIONS_20261211.md",
+    "bytes": 2156,
+    "sha256": "8cfb907e572b586b7f544c572196f8fc736c3d8f17795c5adbee29e6ab73d38d"
+  },
+  {
+    "path": "docs/WORKFLOW_STATUS.md",
+    "bytes": 1667,
+    "sha256": "b25bf7fcecb9abe062fa2aaa92e2db94d7f7ca9694756d89af8e56cfb5cae507"
+  },
+  {
+    "path": "docs/WORKSPACE.md",
+    "bytes": 1727,
+    "sha256": "adf7d466780fd8dc1d05ab020495f62058eaa2b81f7a667ff5083daf03bb9903"
+  },
+  {
+    "path": "environment-arcgis-notes.txt",
+    "bytes": 376,
+    "sha256": "544bbd00116202494810c391bc9fa977e5708c8afc57db04e3643acd7537b9dd"
+  },
+  {
+    "path": "LICENSE.md",
+    "bytes": 593,
+    "sha256": "deb1a3b934dea92dba88e1ccdb60aaa1262fb9a27408fcfa92969b22e7e091fb"
+  },
+  {
+    "path": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "sha256": "8fd8cbdbaf4200a30d997619a82b3d081cd54a36662501268773434ddb77f85a"
+  },
+  {
+    "path": "metadata/code_preparation_lineage.json",
+    "bytes": 33199,
+    "sha256": "c92741165ec9c4a101e8ba55d5b6f7b03f8a43bda38e2dc348049d592d68782a"
+  },
+  {
+    "path": "metadata/communal_comparison_summary_20261211.json",
+    "bytes": 545,
+    "sha256": "da55dacd0c5a38a675b12e4949953dc79e3c66a4aba4a7cb75cd382b3b364c63"
+  },
+  {
+    "path": "metadata/current_figure_recipes_20261211.json",
+    "bytes": 444,
+    "sha256": "44e23b50c68b2971ac67535bdb46a9f72363f7705fd75fbdad96e8a256e53859"
+  },
+  {
+    "path": "metadata/d8_flat_analysis_20261210.json",
+    "bytes": 2446,
+    "sha256": "de98af0982c6b64ac521fae5da9eddc7a3f369602f91b5c901f9466a71452f7c"
+  },
+  {
+    "path": "metadata/external_record_schemas.json",
+    "bytes": 1485,
+    "sha256": "8facce8dfbbeeec1048155424a56813a039c5ddd0befa8acb542d935e3ba3505"
+  },
+  {
+    "path": "metadata/gis_replay_summary_20261210.json",
+    "bytes": 2046,
+    "sha256": "8fd944e3c92f7ffd849804e3376e37938a84b45413469d75455a0fa47deae072"
+  },
+  {
+    "path": "metadata/github_publication.json",
+    "bytes": 428,
+    "sha256": "8b9ddb799d9c8c3da8657c69261636e87f2f55fbeb5e33bd4b00a35afa574c2f"
+  },
+  {
+    "path": "metadata/grouped_assets_preparation_20261211.json",
+    "bytes": 393,
+    "sha256": "824fbd25081a86bd14464cbc3ec0c45ef34d777bc47eb614068139aabd070103"
+  },
+  {
+    "path": "metadata/history/preparation_v01_receipt.json",
+    "bytes": 563,
+    "sha256": "54a771bc51105363873c1ad757a16cc926a80157cb9c63e3d9a0ac8eceab1dd4"
+  },
+  {
+    "path": "metadata/manuscript_layout_preparation_20261211.json",
+    "bytes": 462,
+    "sha256": "4de76f59cd6894e4b1e29744296543055e7c0e0bebf8a144f59ccfc31c1211e1"
+  },
+  {
+    "path": "metadata/manuscript_replay_checks_20261210.json",
+    "bytes": 2146,
+    "sha256": "30b89aec8c7f84276e918acaf269335bd51332c4cb0a612a6254dfbee2526fce"
+  },
+  {
+    "path": "metadata/package_refresh_checks_20261211.json",
+    "bytes": 637,
+    "sha256": "716ed8fd20684ee9f7f9e59bdb0290a9f6cca02fc505352780e2e2d7a06ce255"
+  },
+  {
+    "path": "metadata/palette_accessibility_20261211.json",
+    "bytes": 12884,
+    "sha256": "d5a78e6de1cf70136577f6fe8f215b8ecdc81d1a26a9b273714899fb026fd332"
+  },
+  {
+    "path": "metadata/palette_render_20261211.json",
+    "bytes": 3072,
+    "sha256": "80c7c8d2a5ab6ad7cdf29fac0b31785ef37f3f788dfff7b48bc684f604789083"
+  },
+  {
+    "path": "metadata/path_override_schema.json",
+    "bytes": 5769,
+    "sha256": "0c9dc4c21341da30b008a3b5df5f502813f5821d62fc50b16dfdd55998978898"
+  },
+  {
+    "path": "metadata/preparation_status.json",
+    "bytes": 991,
+    "sha256": "78c905ba4d5940eb4af5f0cd3ee78df349cec70f1d93992d19300490095faf58"
+  },
+  {
+    "path": "metadata/public_boundary.json",
+    "bytes": 366,
+    "sha256": "63c8de611ecc4fb795e7ab575b7318b4eda9b3a412ee7b9549edcfcc973f5f58"
+  },
+  {
+    "path": "metadata/public_notebook_execution.json",
+    "bytes": 3801,
+    "sha256": "4b174e32c1af8a0d33f4bdd64c7316208dfebaae9e5aa12901d627ecbc6f1f9a"
+  },
+  {
+    "path": "metadata/release_preparation_receipt.json",
+    "bytes": 804,
+    "sha256": "1e5eb3030e09a9cc2d6153e53e71e289d07d85207a026f360226157ddf4c81c5"
+  },
+  {
+    "path": "metadata/runtime_versions_observed.json",
+    "bytes": 265,
+    "sha256": "ac0d3f9e0147cd27783b66d232a1782369c7b079047d8e26e7e70a8f6d025bca"
+  },
+  {
+    "path": "metadata/source_access_manifest.json",
+    "bytes": 2598,
+    "sha256": "ceb3b4a1651de00eab7a751f4cf55582234c5e91c85ae60d1d9bff7134a1339a"
+  },
+  {
+    "path": "metadata/source_catalog.csv",
+    "bytes": 12264,
+    "sha256": "fe2ab9840693c261432e035aff9203a7c7ff4685fdb766c525647072d3c564b9"
+  },
+  {
+    "path": "metadata/source_rights_register_20261210.csv",
+    "bytes": 9152,
+    "sha256": "62a2d3503c74be0c2a46b2d9014de547477ff3e6b648edb2620c971ca923200f"
+  },
+  {
+    "path": "metadata/source_temporal_confirmations_20261211.json",
+    "bytes": 697,
+    "sha256": "0cab3d9f03788803a29d643c4597da7dc48964a116c5b06928a3262bfd8370c9"
+  },
+  {
+    "path": "metadata/workflow_observations_summary_20261211.json",
+    "bytes": 2291,
+    "sha256": "cf29b65677f5baded3f712b9ccfdf331811277120c5f91e3246a16598f07685f"
+  },
+  {
+    "path": "metadata/workflow_registry.json",
+    "bytes": 16651,
+    "sha256": "ef7f439b3e63a19ffaaa2bd814c5219010f906e0c3ba2f8a15291aea51b601be"
+  },
+  {
+    "path": "notebooks/00_reproducibility_overview.ipynb",
+    "bytes": 1840,
+    "sha256": "6d220911e04369af65c0843adeaa44dae715b0053c3298caf43b2043db48df85"
+  },
+  {
+    "path": "notebooks/00_RUN_ALL.ipynb",
+    "bytes": 2889,
+    "sha256": "4193a647b36bdb9b59ed4030dabc0d460cae65df216692533d134fb74f3f9b7b"
+  },
+  {
+    "path": "notebooks/01_candidate_exposure_synthesis.ipynb",
+    "bytes": 2346,
+    "sha256": "27d15579ce151f1e7e60b0bdb7c1deb13d07b87896c22e3b397e14a3f3f1c8cf"
+  },
+  {
+    "path": "notebooks/02_reference_sensitivity.ipynb",
+    "bytes": 2598,
+    "sha256": "6c6582ebc9df75bccf8427ae6a44c0357b09fd34344d184dee51329f1332c12a"
+  },
+  {
+    "path": "notebooks/03_study_area_shapefiles.ipynb",
+    "bytes": 20515,
+    "sha256": "f7a82025cfd2ef2115e5ca7d33b7f74c7d0c20622d47a1a485316a9a19bd43eb"
+  },
+  {
+    "path": "notebooks/04_validation_observation_support.ipynb",
+    "bytes": 8063,
+    "sha256": "d0f038cc52297522713fdc5bb723f8daea831e3a5f63d76918b089cbf797f0b3"
+  },
+  {
+    "path": "notebooks/05_flood_event_reconciliation.ipynb",
+    "bytes": 7521,
+    "sha256": "ba01a545ad83e6d18ccd331801e39dc2377bbc73a784b06949bf2e82fd29f99b"
+  },
+  {
+    "path": "notebooks/06_documentary_source_versions.ipynb",
+    "bytes": 4587,
+    "sha256": "f88639943a8e3c01b54d79b9f042c2add6ef5f8b67567272f5b877fa0c36dcfc"
+  },
+  {
+    "path": "notebooks/07_exploratory_presence_area.ipynb",
+    "bytes": 132150,
+    "sha256": "f14ec087c270373f165733d718a1ef94073d7b2a228310c1b0bffcbb7358f121"
+  },
+  {
+    "path": "notebooks/08_external_validation_research.ipynb",
+    "bytes": 9043,
+    "sha256": "ac45d12d9a6724ebdda8ae52d2c8867a900d4b58e558fb62c1a3984b8ae4f6ca"
+  },
+  {
+    "path": "notebooks/09_external_landmark_matching.ipynb",
+    "bytes": 11428,
+    "sha256": "849bec51b7eb7cc05eefb7091d5c330e6f2ede1ca499f41ba6492873e8038343"
+  },
+  {
+    "path": "notebooks/10_crowdsourcing_chronology.ipynb",
+    "bytes": 9353,
+    "sha256": "2b52350ff9aebbd83f87b34989ebd9892d19bdd50629d5ec78237743166bbf8b"
+  },
+  {
+    "path": "notebooks/11_crowdsourcing_hazard_support.ipynb",
+    "bytes": 6303,
+    "sha256": "599a13238ea7094c3c32814d211a536e2997fe89548955a830819b3c07368bdd"
+  },
+  {
+    "path": "notebooks/12_grouped_flood_observation.ipynb",
+    "bytes": 6985,
+    "sha256": "85917294e0a732b087e0aaa5901c7f160c5d36f99f89665a4e294514b32409b9"
+  },
+  {
+    "path": "notebooks/13_observation_dependency_registry.ipynb",
+    "bytes": 11234,
+    "sha256": "a076533dc1225fab6d6a15625592eb6212b9ac7bbb5bd7a1c3a442d5fcabd03a"
+  },
+  {
+    "path": "notebooks/14_observation_weighting_sensitivity.ipynb",
+    "bytes": 191180,
+    "sha256": "5bee1b8339b364f959ba384a5299eea37452777c988cb3c72eaa45b6797b4e41"
+  },
+  {
+    "path": "notebooks/15_documentary_episode_review.ipynb",
+    "bytes": 4576,
+    "sha256": "3a0f81c044bde27664fedabc350f47a367436e53f8571dec52ed4b8502d1d85a"
+  },
+  {
+    "path": "notebooks/16_site_anchor_distance_checks.ipynb",
+    "bytes": 6860,
+    "sha256": "900afdc399b4ebcda55cd3eba99f22f22c83cf994036199c692a69146ba1f6ec"
+  },
+  {
+    "path": "notebooks/17_evaluation_usage_register.ipynb",
+    "bytes": 9166,
+    "sha256": "9741dea6a25baa02b3aa08a58c3a059bc753a1b36ab452a2a63df8d2e502ae54"
+  },
+  {
+    "path": "notebooks/18_record_locality_checks.ipynb",
+    "bytes": 5708,
+    "sha256": "c91d9ee1a577da17ab824500c233d72b105b5074b2b744950bd5c6fea342bf93"
+  },
+  {
+    "path": "notebooks/19_catnat_baseline_support.ipynb",
+    "bytes": 4610,
+    "sha256": "b11e4bff3431f1ca7ed98e25b06929b4b1f7e8e7942012489b686f01076307a7"
+  },
+  {
+    "path": "notebooks/20_notice_omission_sensitivity.ipynb",
+    "bytes": 123470,
+    "sha256": "1a80268f4657e3779c639146c4fdf056b6ccf1233d17b4ad25f34992d7da9a5d"
+  },
+  {
+    "path": "notebooks/21_private_site_review_maps.ipynb",
+    "bytes": 10523,
+    "sha256": "c8cfdaa7eba4cb660bdaf092250403b51aae99eb32a1b1ba620c8de4e514bd2b"
+  },
+  {
+    "path": "notebooks/22_author_site_concordance.ipynb",
+    "bytes": 162717,
+    "sha256": "561d8482a28601f23036cf0ec45faa98550adc4aaac3dbe9b76275da5c7e2569"
+  },
+  {
+    "path": "notebooks/23_local_cartography_inventory.ipynb",
+    "bytes": 1003,
+    "sha256": "f542d91a8a94077e1d2fca10762f80aac27dd23a9ccaea33a5dc1cf6f3b4c6e2"
+  },
+  {
+    "path": "notebooks/24_historical_2017_source_versions.ipynb",
+    "bytes": 1008,
+    "sha256": "3cb4230cccfe47bc113a9914220b3f9553bd137080f69ec5431b010dddcd781f"
+  },
+  {
+    "path": "notebooks/25_documentary_evidence_consolidation.ipynb",
+    "bytes": 1059,
+    "sha256": "9dcbc3de42102174b3c20666862667f564709f8fe864a20fdd71a148f38c10a7"
+  },
+  {
+    "path": "notebooks/26_external_inventory_accessibility.ipynb",
+    "bytes": 1051,
+    "sha256": "8d5b001a99d1984b5a5f8cc91708cf2412d5ad6c005081069000087e2d7e5ecc"
+  },
+  {
+    "path": "notebooks/27_named_sector_documentary_review.ipynb",
+    "bytes": 1061,
+    "sha256": "4b5517ae5200b942e6d388b31998152723e16c5c10de7e52cfb73944c6eac950"
+  },
+  {
+    "path": "notebooks/28_survey_questionnaire_date_audit.ipynb",
+    "bytes": 1262,
+    "sha256": "1529be660140bd7d10621027607eb136ec0076f70bd62aa0f5630c465fe0e740"
+  },
+  {
+    "path": "notebooks/29_survey_susceptibility_crossing.ipynb",
+    "bytes": 1264,
+    "sha256": "2dc253f528b73dc5c5ab6c63dde88a02bffff1e1290a9639c3d514dc5ce338cf"
+  },
+  {
+    "path": "notebooks/30_damage-site_presence-area_evaluation.ipynb",
+    "bytes": 1274,
+    "sha256": "ea0e4255fa58627e693bba542e357e90970984470d176c661f8b2236f7f73673"
+  },
+  {
+    "path": "notebooks/31_june_chirps_reconstruction.ipynb",
+    "bytes": 1607,
+    "sha256": "fbbefbcd08ce823110d39bc2d7e9d9691815e9031d2a3b8547856e3c00b23222"
+  },
+  {
+    "path": "notebooks/32_asf_dem_provenance_and_resampling.ipynb",
+    "bytes": 1253,
+    "sha256": "e93291b92140f26ce2df8a57bb68c36b909781c3f2a026a333b9396cac962b63"
+  },
+  {
+    "path": "notebooks/33_documented_dem_reference_comparison.ipynb",
+    "bytes": 1271,
+    "sha256": "ec01f0fb17d5104d3e23e1489a568ac59988cf80d11b1fe5267c091e727e49e9"
+  },
+  {
+    "path": "notebooks/34_matched-grid_slope_and_twi_comparison.ipynb",
+    "bytes": 1279,
+    "sha256": "84c384dad4209452f72d4c04ed044c05a88c37306baa8f9f06ba6d3197f98151"
+  },
+  {
+    "path": "notebooks/35_ahp_judgement_traceability.ipynb",
+    "bytes": 1253,
+    "sha256": "c8916cf4d84ee0b7d3280830b42e5c3da82f3b8f64cae9951a420a5ba3379513"
+  },
+  {
+    "path": "notebooks/36_source_rights_and_package.ipynb",
+    "bytes": 1149,
+    "sha256": "19be1b7581194c9218ed70e488dcc25505931637c0b69fa3dab50b10f005c0e5"
+  },
+  {
+    "path": "notebooks/37_GIS_replay_record.ipynb",
+    "bytes": 1360,
+    "sha256": "f4337e128970665c3569a98d1f1a12e543e764941f4fe7b9d06eb04946d92e4a"
+  },
+  {
+    "path": "notebooks/38_D8_flat_routing_diagnostic.ipynb",
+    "bytes": 2036,
+    "sha256": "2a57e71aef3610f917bda180ce014e6d3b5aec6fecc2a653bb95a3d77762fa93"
+  },
+  {
+    "path": "notebooks/39_communal_susceptibility_comparison.ipynb",
+    "bytes": 2512,
+    "sha256": "4ff1cc3752d3d36cbec40fe4b68146292bbcf319a496f5511cf0cab82078d691"
+  },
+  {
+    "path": "notebooks/40_workflow_and_observation_map.ipynb",
+    "bytes": 2380,
+    "sha256": "c137a4f30c9ca73288b5b47d0bc3cae9803c6b2998885a7ad6b65564f3cd7028"
+  },
+  {
+    "path": "notebooks/41_differentiated_palettes_accessibility.ipynb",
+    "bytes": 2395,
+    "sha256": "5d8b5ad9f9beaf6adc9b60aa6fd9c28250f9bb51b468953d7268681b92c2589a"
+  },
+  {
+    "path": "notebooks/42_hierarchical_workflow.ipynb",
+    "bytes": 1760,
+    "sha256": "379c29fc8b44d8d3093d46353e198f19d1eb082231ff6aa00054ebff1c116163"
+  },
+  {
+    "path": "notebooks/43_study_area_editorial_revision.ipynb",
+    "bytes": 1826,
+    "sha256": "2d1980e8bc74bc8a99733117ecae3711289a0525951b2ccac41eff313b8b9343"
+  },
+  {
+    "path": "notebooks/44_grouped_publication_figures.ipynb",
+    "bytes": 1796,
+    "sha256": "bf778de7f6e94501f29b2457da3b9a265be772d397d0a254f691d551dd9b5a49"
+  },
+  {
+    "path": "PUBLICATION_STATUS.txt",
+    "bytes": 362,
+    "sha256": "4e49f63d49dd89265a0abf666f00381a6cdbda6c0921d4ecdb806627cd223dab"
+  },
+  {
+    "path": "README.md",
+    "bytes": 7261,
+    "sha256": "22f4bc3ee1bc601a7c865c0d0633d3a90ea945090d41488cd20922921204b0ac"
+  },
+  {
+    "path": "requirements-portable.txt",
+    "bytes": 389,
+    "sha256": "3f3652b16cffa2d47dfb7f3343f2d5acc475d8bf999be9afe2035c9c67edd33b"
+  },
+  {
+    "path": "scripts/nhess_runtime.py",
+    "bytes": 1363,
+    "sha256": "8b523b4ca54774966393a292b670c965e67fcdb19a3e4fbabcd72db08a71054b"
+  },
+  {
+    "path": "scripts/python/audit_ahp_matrices.py",
+    "bytes": 3292,
+    "sha256": "6cf70fab34fd646d9573ccde19bfa7f1adede854a62eb6c8a186166c57b0673f"
+  },
+  {
+    "path": "scripts/python/audit_catnat_baseline_support.py",
+    "bytes": 2316,
+    "sha256": "c7b881f98181eb8f7642262f22e543aae1ae7bbed6ee12fa646902edc211b6f8"
+  },
+  {
+    "path": "scripts/python/audit_crowdsourcing_chronology.py",
+    "bytes": 6785,
+    "sha256": "c4cec9bbed39d87d57111e9ec765842e1dbe93b55a83406912cc571ee15cb93f"
+  },
+  {
+    "path": "scripts/python/audit_episode_review.py",
+    "bytes": 2388,
+    "sha256": "da81c1678a465eb24145c6fe762d25634125d705c78b88932609c2cebdfe81b1"
+  },
+  {
+    "path": "scripts/python/audit_exposure_archives.py",
+    "bytes": 5750,
+    "sha256": "21595c04a81db88ff97efec429848a52c545d4c08673c80b427f1631c97d0864"
+  },
+  {
+    "path": "scripts/python/audit_notice_omission_sensitivity.py",
+    "bytes": 5033,
+    "sha256": "d6167858dd72009026a93e28353d705f60603b65e3005522e8b8fad7b913cf94"
+  },
+  {
+    "path": "scripts/python/build_exposure_synthesis.py",
+    "bytes": 4315,
+    "sha256": "45f3395a3f57f5ac929bfca65e8b59174dbdedfe01c885c4d8f7c1799bf41c4a"
+  },
+  {
+    "path": "scripts/python/build_observation_dependency_registry.py",
+    "bytes": 8101,
+    "sha256": "54e098adc633de400fb597ff72edeba7656d794638c93a722ab5162986193c22"
+  },
+  {
+    "path": "scripts/python/build_reconciliation.py",
+    "bytes": 5475,
+    "sha256": "0458af0e31be79c4b55aa5571116a526b30160c7e06da25a8371b688dbc07b0d"
+  },
+  {
+    "path": "scripts/python/check_crowd_chronology_parser.py",
+    "bytes": 1605,
+    "sha256": "855ebb9e37328308b9b2f6551008a0fcad614a38374bd6a47213e537fa586ef9"
+  },
+  {
+    "path": "scripts/python/check_preparation.py",
+    "bytes": 1900,
+    "sha256": "4ada60eb5f43fff9f9bd78ca79f2671b42bacc78494092aa498de61d441dea91"
+  },
+  {
+    "path": "scripts/python/classify_crowd_hazard_support.py",
+    "bytes": 3929,
+    "sha256": "24c1130319b8af722310516769e1f340c43a07f95a86474577d887c13faf6053"
+  },
+  {
+    "path": "scripts/python/communal_susceptibility.py",
+    "bytes": 9391,
+    "sha256": "4ececd7177f225ef89d80732735bf009bbf24f6ecb8e317bd317ff393c4c37ed"
+  },
+  {
+    "path": "scripts/python/compile_external_candidates.py",
+    "bytes": 6457,
+    "sha256": "7ae3c16b9dbc037e11ce351cd878cb01694129170760c5aac0d18ba7ec636ec6"
+  },
+  {
+    "path": "scripts/python/consolidate_evaluation_status.py",
+    "bytes": 6286,
+    "sha256": "23527f55fe9a59bbefb8fd987e58d88d50b7e01b8b6848ed3f14d5ee85dd73fe"
+  },
+  {
+    "path": "scripts/python/criterion_scoring.py",
+    "bytes": 2488,
+    "sha256": "d5e0176f7372e306caea3bd2ed140c36032bd92891df8e866e37ebec35f06d40"
+  },
+  {
+    "path": "scripts/python/differentiated_map_palettes.py",
+    "bytes": 20662,
+    "sha256": "84f5437228db90e8be18883378dd895ef8fd9beb6a82be0560252291b7a0252f"
+  },
+  {
+    "path": "scripts/python/evaluate_author_site_concordance.py",
+    "bytes": 6318,
+    "sha256": "c30221268c1832d4fcc0d5eb87389a4fe5a8ea81214e218b2a2328169a2db784"
+  },
+  {
+    "path": "scripts/python/fetch_official_study_boundaries.py",
+    "bytes": 1790,
+    "sha256": "fb1c06e0b767f21ad24397bd95cede5f91a0f5116eaae713efdd1473ee9678da"
+  },
+  {
+    "path": "scripts/python/fetch_verified_source.py",
+    "bytes": 2101,
+    "sha256": "31c34303e609fc92f2cd52b6fcde6a9ed2b90051bd7f69501fd52feda76dfb50"
+  },
+  {
+    "path": "scripts/python/flood_sensitivity.py",
+    "bytes": 6528,
+    "sha256": "3d2cf797255d85c183f3babf671a0e64402cc16e2eae9e0e828efd9b7ba4728f"
+  },
+  {
+    "path": "scripts/python/grouped_publication_figures.py",
+    "bytes": 11492,
+    "sha256": "3489d8db1378b5fd90bb72d455941929d50720767c9fbf6c90e9cbcac3f1dc0a"
+  },
+  {
+    "path": "scripts/python/hierarchical_workflow.py",
+    "bytes": 5440,
+    "sha256": "46a4a802e9ebcacb907e99c017ab9c8efed40e78998906d695eee7ac3a4a3051"
+  },
+  {
+    "path": "scripts/python/nhess_runtime.py",
+    "bytes": 1363,
+    "sha256": "8b523b4ca54774966393a292b670c965e67fcdb19a3e4fbabcd72db08a71054b"
+  },
+  {
+    "path": "scripts/python/presence_area_scores.py",
+    "bytes": 1320,
+    "sha256": "2989b3cb00ecd0bf898b591b3ac9336b52332651a2e4e5038e842160c531fa4f"
+  },
+  {
+    "path": "scripts/python/render_study_area_editorial.py",
+    "bytes": 10824,
+    "sha256": "97c7cd064d4b575bea5cfad62f39dfdf6dc1e840f379e17427abdf94bf5a3805"
+  },
+  {
+    "path": "scripts/python/replay_public_validation.py",
+    "bytes": 3703,
+    "sha256": "91465d442d52c22b912cb8223fa9f6900691b60475f0c61ba2fdd4bdac8d4904"
+  },
+  {
+    "path": "scripts/python/review_external_anchor_roles.py",
+    "bytes": 3365,
+    "sha256": "bbd3dbea34a58833908a141eabeeab94d70687b0e8881d9b981afd7c0b41aef3"
+  },
+  {
+    "path": "scripts/python/workflow_observation_figures.py",
+    "bytes": 10016,
+    "sha256": "e844e9c34c1c3ff7acb49e4b8a480cd9b067f1681a4c601ea5f2bc9d22d43017"
+  },
+  {
+    "path": "scripts/release_boundary.py",
+    "bytes": 781,
+    "sha256": "8158e6d46171707341f7c774528d0e5ce4f81c2d866e7b7d161fdbd9d979d211"
+  },
+  {
+    "path": "scripts/reproduce_portable_checks.py",
+    "bytes": 1623,
+    "sha256": "13f93fac8a2e7884678f253d27804c0862fb40d507e0eec3022f2a88e10d82df"
+  },
+  {
+    "path": "scripts/run_workflow.py",
+    "bytes": 1095,
+    "sha256": "fb25ac486d82b00a5552e758dbf77c2fe49ddf104309b8b3dca0f76f6b3c6a66"
+  },
+  {
+    "path": "scripts/verify_package.py",
+    "bytes": 3899,
+    "sha256": "d655ba8362463f4580716c44b41ea4f27555ab3b3eb873ef3f9585ae42b52e97"
+  },
+  {
+    "path": "scripts/workflows/NHESS_AHP_justification_20261210/audit_AHP_rationale.py",
+    "bytes": 4691,
+    "sha256": "dd6e422ba5665f2e55cc062084b046075caa8ae72ada6e1c28cacb5e415b36bd"
+  },
+  {
+    "path": "scripts/workflows/NHESS_cartographie_E_audit/audit_cartographie_e.py",
+    "bytes": 5422,
+    "sha256": "dec2b2f7292d8697d328f9ae2dafc5bb3b9dfc6c26f6d7771ac6c2142455d101"
+  },
+  {
+    "path": "scripts/workflows/NHESS_cartographie_E_audit/check_cartographie_arcgis.py",
+    "bytes": 1808,
+    "sha256": "919402552d8350c3dc7deed69f4567f8e494d2a063410ff22a892d1ccca957e0"
+  },
+  {
+    "path": "scripts/workflows/NHESS_cartographie_E_audit/resolve_2017_versions.py",
+    "bytes": 5446,
+    "sha256": "18be52078067e9d752c7aa34ae5697d2dc7beec7f7380b63168e88ec62d01795"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_provenance_20261210/audit_dem_lineage.py",
+    "bytes": 2909,
+    "sha256": "24d9fbfdf28304dc3dd65915bf9e1e61c0613143cfbaf5db0e0745d5dd4093f4"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_provenance_20261210/fetch_asf_dem_guides.py",
+    "bytes": 968,
+    "sha256": "24cc3d7617185df12220dc859bb436f557ada55b048cc021e524a3f50c6e37dc"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_provenance_20261210/inspect_raster_functions.py",
+    "bytes": 2281,
+    "sha256": "32d28fd7cf39a2b334489f49c1a53d2b74422c74bf987412f16116fcf445ebbe"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_dem_clip.py",
+    "bytes": 4740,
+    "sha256": "699782502c227a7371d8b875a7a79d2ce3753f537b5526817306dd258a4eeada"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_fill_grid.py",
+    "bytes": 2539,
+    "sha256": "896eaa3daf62c9df6190ed53e90b9ed90558188ae11de0b8c625331f1bd841ab"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/acquire_reference.py",
+    "bytes": 1932,
+    "sha256": "4aea378a232a6f3540f1883b2c25d600bcab12e733ed0ee8afbf9a11d85c8c32"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/check_geoid_conversion.py",
+    "bytes": 1613,
+    "sha256": "29e14bb9cee2824b6b3f4e33897800f2624780a65e6dd473226fb776f599b2ee"
+  },
+  {
+    "path": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/compare_dem_reference.py",
+    "bytes": 10536,
+    "sha256": "d2def15e057a53defb85a022da58c46531af9266f81406f997c0ee722a0abc8b"
+  },
+  {
+    "path": "scripts/workflows/NHESS_inventory_search_20261210/audit_survey_eligibility.py",
+    "bytes": 6276,
+    "sha256": "64aafcfa90d0314fdeac589aa76ea6cc26abbd03d45ed7f866c46cad0c0f6b05"
+  },
+  {
+    "path": "scripts/workflows/NHESS_inventory_search_20261210/cross_survey_susceptibility.py",
+    "bytes": 8136,
+    "sha256": "28dcd9ddb7d55f4cf066768652d8341f130c40e7625557c31e6cac5625415338"
+  },
+  {
+    "path": "scripts/workflows/NHESS_inventory_search_20261210/evaluate_confirmed_survey_sites.py",
+    "bytes": 6696,
+    "sha256": "e59523ea55d30072336ca7ed473e02e297b7ef7b0bfc5690b7b4b788f3953e49"
+  },
+  {
+    "path": "scripts/workflows/NHESS_inventory_search_20261210/inspect_questionnaire_dates.py",
+    "bytes": 2065,
+    "sha256": "89afa872d2901b96712877b2fb8e0c1906d4fe299f9b24940208834d4568a8d1"
+  },
+  {
+    "path": "scripts/workflows/NHESS_rainfall_revision_20261210/audit_rainfall_sources.py",
+    "bytes": 1981,
+    "sha256": "9d807734e7a9d21ffd43fc0394eccf40bb627ed566caf24510c7cb8ac41dd9e3"
+  },
+  {
+    "path": "scripts/workflows/NHESS_rainfall_revision_20261210/map_june_climatology.py",
+    "bytes": 9447,
+    "sha256": "e81e5a2ed30298378f035358c215ad4d6bce6dc8e8eb7af534dd83115e20308f"
+  },
+  {
+    "path": "scripts/workflows/NHESS_rainfall_revision_20261210/reconstruct_june_climatology.py",
+    "bytes": 6115,
+    "sha256": "f1d140984f646348d35f4e415635765f293f615b9b5834c72ccb1dd0fb6e2245"
+  },
+  {
+    "path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/check_geoid_projection.py",
+    "bytes": 1898,
+    "sha256": "5ae344e68ec3010aa8f81f420a46704451762a856ce440c9c72b13bdb86cd281"
+  },
+  {
+    "path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/compare_derivatives.py",
+    "bytes": 8422,
+    "sha256": "792d009f8f64656aad9daa34761171493035e00287f28a102b18ef23ec070746"
+  },
+  {
+    "path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/derive_common_terrain.py",
+    "bytes": 3141,
+    "sha256": "5741dbba936947082db2a629fe66b15cb9827ac4e768c2383e5c6b1b3e1d3e53"
+  },
+  {
+    "path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/prepare_common_grids.py",
+    "bytes": 3648,
+    "sha256": "74d487d2e72579a78434f7bdb9b00ef70b36b08f9b08265963872c5681a95bfe"
+  },
+  {
+    "path": "scripts/workflows/NHESS_validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "bytes": 2487,
+    "sha256": "f7c5c3a47cb30332053e90e5e502cd9d96229aa9dc62cfb3ca347c351300b348"
+  },
+  {
+    "path": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/inspect_thesis_inventory.py",
+    "bytes": 1547,
+    "sha256": "f7d3c132db0c7a9c26672e07a27ef12ac6e932d69cd2f9271175bb7006bdac97"
+  },
+  {
+    "path": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/record_thesis_review.py",
+    "bytes": 2146,
+    "sha256": "3a2ef075e379b9a4519a38e5a78f6d103340ef5e34b3c124942cf6eb56573f67"
+  },
+  {
+    "path": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/verify_inventory_access_live.py",
+    "bytes": 1465,
+    "sha256": "7756a6bcbfa1b6d5da87031fd8ab9c88bb47d8fb6efbe07957901fc71e0e73b9"
+  },
+  {
+    "path": "scripts/workflows/NHESS_validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "bytes": 4007,
+    "sha256": "8555b13a2bd8acb960c64c6f4f7cf2b1054a71d1a7921f0ad3d33692c3b8d08a"
+  },
+  {
+    "path": "scripts/workflows/NHESS_validation_response_finalisation_20261210/audit_presence_area.py",
+    "bytes": 3641,
+    "sha256": "621e76dda7c83e4e4c6bc4e06ea2866af45d723727c2347c933f05eb1cfc1c57"
+  },
+  {
+    "path": "tests/test_communal_partition.py",
+    "bytes": 2511,
+    "sha256": "7e8bbb4ddccfa78b63733bd7be65796ea43b46c8ed8969f4c5f76bccfa588d00"
+  },
+  {
+    "path": "tests/test_numerical_contracts.py",
+    "bytes": 2316,
+    "sha256": "4c01f5537001adf2267ca83c21450740f524b0a9ccfb09020474cad22b23cf78"
+  },
+  {
+    "path": "tests/test_observation_display.py",
+    "bytes": 919,
+    "sha256": "91498b21e14bbd5f689da38e772fc968376696b2320d7e5f16f7eb44eebe6279"
+  },
+  {
+    "path": "tests/test_release_boundary.py",
+    "bytes": 1239,
+    "sha256": "2021fe55363e6b4d9144bf0cef3bcdec22b2d4b6ca3c521ec5e5fb00d1ee98a3"
+  }
+]

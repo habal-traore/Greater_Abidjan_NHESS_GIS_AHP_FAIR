@@ -1,0 +1,1 @@
+Observed author environment: ArcGIS Pro3.7.3, Python3.13.13, numpy2.3.5, scipy1.16.3, matplotlib3.10.8. A licensed ArcGIS Pro environment with Spatial Analyst, GDAL, pyproj and required add-ons is necessary for GIS recipes. No exact conda export or clean-machine recreation is claimed. Verify versions against metadata/runtime_versions_observed.json and the execution report.

@@ -1,0 +1,6 @@
+{
+  "support_ledger": "../../work/private/point_support_ledger_PRIVATE.json",
+  "historical_curve": "../../results/figures/exploratory_presence_area/presence_area_curve.csv",
+  "notice_review": "../../metadata/catnat_baseline_review_decisions.json",
+  "public_output": "../../results/figures/notice_omission_new"
+}

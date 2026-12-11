@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "version": "0.1.0-preparation.20261210",
+  "python_scripts": 80,
+  "notebooks": 38,
+  "current_workflow_recipes": 29,
+  "offline_tests_passed": 8,
+  "public_control_notebooks_executed": 15,
+  "execution_scope": "Offline package checks and recipe inspection; not private/GIS workflows",
+  "full_GIS_replay": false,
+  "public_data_inputs_bundled": false,
+  "private_data_bundled": false,
+  "all_rights_cleared": false,
+  "remote_repository_created": false,
+  "published": false,
+  "DOI_assigned": false,
+  "author_review_pending": true
+}

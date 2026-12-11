@@ -1,0 +1,20 @@
+{
+  "evidence": "Author confirmations, not new independent source/version verification",
+  "CATNAT": {
+    "local_extraction_month": "2024-02",
+    "exact_extraction_day_known": false,
+    "reported_web_consultation": "2024-02-29",
+    "publication_date_not_independently_established": true
+  },
+  "EM_DAT": {
+    "local_extraction_month": "2024-02",
+    "exact_extraction_day_known": false,
+    "equivalence_to_separate_research_archive_established": false
+  },
+  "Esri_landcover": {
+    "reported_download_or_use_year": 2025,
+    "download_and_use_dates_not_distinguished": true,
+    "exact_historical_package_version_known": false
+  },
+  "redistribution_rights_not_inferred_from_dates": true
+}

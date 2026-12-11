@@ -1,0 +1,9 @@
+{
+  "records": "../../data/private/documentary_records_PRIVATE.json",
+  "domain": "../../data/derived/primary_terrestrial_domain.tif",
+  "flood_index": "../../data/derived/flood_reference_index.tif",
+  "flood_classes": "../../data/derived/flood_reference_classes.tif",
+  "private_output": "../../work/validation_private_new",
+  "public_output": "../../results/validation_support_new",
+  "independence_author_confirmed": true
+}

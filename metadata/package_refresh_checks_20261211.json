@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "version": "0.7.0-preparation.20261211",
+  "unit_tests_passed": 14,
+  "unit_tests_skipped": 0,
+  "unit_test_environment": "Existing ArcGIS Pro Python environment with GDAL/NumPy, no ArcPy licence claimed",
+  "entry_notebook": "00_RUN_ALL.ipynb",
+  "entry_notebook_execution": "Executed successfully in an external private snapshot, public output cleared",
+  "adopted_matrix_recalculation": "Both weights reproduced, maximum absolute difference 2.220446049250313e-16",
+  "GIS_production_rerun_in_this_refresh": false,
+  "raw_data_read_in_this_refresh": false,
+  "public_remote_created": false,
+  "doi": null
+}

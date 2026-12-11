@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "unit_count": 23,
+  "domain_cells": 22496001,
+  "domain_area_km2": 3514.86222844828,
+  "uniquely_assigned_cells": 22215954,
+  "unassigned_cells": 279286,
+  "overlap_ambiguous_cells": 761,
+  "interpretation": "Area composition, not risk, affected people, administrative performance, event probability or model validation. The two hazards are not summed.",
+  "classwise_conservation_passed": true,
+  "local_GIS_notebook_executed": true,
+  "raw_geometry_redistributed": false,
+  "source_rights_not_fully_cleared": true
+}

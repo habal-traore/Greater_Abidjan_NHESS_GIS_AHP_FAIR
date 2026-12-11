@@ -1,0 +1,108 @@
+{
+  "id": "landslide_reference_scoring_candidate_01",
+  "status": "Concrete reference proposal, author score decision pending; no predictive validation",
+  "domain_configuration": "config/final/primary_domain.json",
+  "weights_configuration": "config/final/landslide_weights.json",
+  "weights": [
+    0.43526146271025895,
+    0.48692218524814046,
+    0.07781635204160062
+  ],
+  "criteria_order": [
+    "Slope",
+    "TWI",
+    "Land cover"
+  ],
+  "slope": {
+    "units": "degrees",
+    "breaks": [
+      1,
+      5,
+      9,
+      14
+    ],
+    "scores": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "direction": "increasing",
+    "physical_range": [
+      0,
+      90
+    ],
+    "basis": "Candidate thresholds already compared; published manuscript boundaries with explicit interval rule"
+  },
+  "twi": {
+    "units": "dimensionless",
+    "breaks": [
+      7.109238032733598,
+      10.150512218475214,
+      12.823147108975423,
+      15.587941823285984
+    ],
+    "scores": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "direction": "increasing hypothesis",
+    "basis": "Natural-break boundaries saved in project; same as existing comparison; not calibrated event thresholds"
+  },
+  "landcover": {
+    "schema": "verified source level2",
+    "scores": {
+      "11": 4,
+      "12": 4,
+      "13": 5,
+      "14": 2,
+      "21": 3,
+      "22": 2,
+      "23": 3,
+      "24": 3,
+      "31": 1,
+      "32": 2,
+      "33": 4,
+      "41": 3
+    },
+    "labels": {
+      "11": "Urban fabric",
+      "12": "Industrial, commercial and transport units",
+      "13": "Mine, dump and construction sites",
+      "14": "Artificial, non-agricultural vegetated areas",
+      "21": "Arable land",
+      "22": "Permanent crops",
+      "23": "Pastures",
+      "24": "Heterogeneous agricultural areas",
+      "31": "Forests",
+      "32": "Scrub and/or herbaceous vegetation associations",
+      "33": "Open spaces with little or no vegetation",
+      "41": "Wetlands"
+    },
+    "basis": "Mechanistic hypothesis only; not numeric values established by external literature"
+  },
+  "interval_rule": "Lower inclusive, upper exclusive at internal breaks; exact boundary enters higher class",
+  "normalisation": "(score - 1)/4",
+  "aggregation": "Weighted sum with full precision adopted AHP weights; common mask, no local renormalisation",
+  "index_class_breaks": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "index_class_meaning": "Fixed equal-width index intervals, not probabilities or calibrated hazard thresholds",
+  "numerical_rounding_decimals": 12,
+  "missing_policy": "NoData outside adopted domain; no score assigned to raw0/51/255",
+  "limitations": [
+    "No lithology, soil strength or rainfall-trigger modelling",
+    "No runout or damage estimation",
+    "TWI and slope dependent; ablation sensitivity documented",
+    "LULC scores are explicit prior judgements, not empirical coefficients"
+  ],
+  "predictively_validated": false,
+  "author_scores_adopted": false
+}

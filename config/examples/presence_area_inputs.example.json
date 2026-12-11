@@ -1,0 +1,8 @@
+{
+  "source": "CATNAT",
+  "expected_records": 9,
+  "support_ledger": "../../work/validation_private_new/point_support_ledger_PRIVATE.json",
+  "domain": "../../data/derived/primary_terrestrial_domain.tif",
+  "flood_index": "../../data/derived/flood_reference_index.tif",
+  "output": "../../results/figures/exploratory_presence_area_new"
+}

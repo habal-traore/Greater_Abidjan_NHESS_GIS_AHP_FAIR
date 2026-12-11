@@ -1,0 +1,17 @@
+{
+  "version": "0.7.0-preparation.20261211",
+  "notebooks": [
+    43,
+    44
+  ],
+  "source_data_bundled": false,
+  "private_local_notebooks_previously_executed": true,
+  "public_GUIDES_have_cleared_outputs": true,
+  "adapted_43_renderer_executed_in_this_refresh": false,
+  "44_renderer_exact_source_copy": true,
+  "model_changed": false,
+  "numerical_results_changed": false,
+  "manuscript_preview_pages": 24,
+  "figures": 8,
+  "tables": 10
+}

@@ -1,0 +1,72 @@
+{
+  "layers": [
+    {
+      "label": "gis_osm_pois_free_1",
+      "path": "../../data/raw/osm/gis_osm_pois_free_1.shp"
+    },
+    {
+      "label": "gis_osm_pois_a_free_1",
+      "path": "../../data/raw/osm/gis_osm_pois_a_free_1.shp"
+    },
+    {
+      "label": "gis_osm_places_free_1",
+      "path": "../../data/raw/osm/gis_osm_places_free_1.shp"
+    },
+    {
+      "label": "gis_osm_places_a_free_1",
+      "path": "../../data/raw/osm/gis_osm_places_a_free_1.shp"
+    },
+    {
+      "label": "gis_osm_transport_free_1",
+      "path": "../../data/raw/osm/gis_osm_transport_free_1.shp"
+    },
+    {
+      "label": "gis_osm_roads_free_1",
+      "path": "../../data/raw/osm/gis_osm_roads_free_1.shp"
+    }
+  ],
+  "public_output": "../../results/tables/site_anchor_distances_new",
+  "private_output": "../../work/private/site_anchor_distances_new",
+  "records": "../../work/private/documentary_records_PRIVATE.json",
+  "expected_input_sha256": "30c0cff356839611b090b5286b183187e13a402b70896e351058c5513cc151d7",
+  "rules": [
+    {
+      "record_uid": "EMDAT:35",
+      "aliases": [
+        "rue ministre",
+        "ministre",
+        "paris baguette",
+        "riviera 3"
+      ],
+      "support": "Report names several separate places; no single target site established."
+    },
+    {
+      "record_uid": "EMDAT:39",
+      "aliases": [
+        "bagnon"
+      ],
+      "support": "Article metadata name surroundings of Bagnon market, not an exact flood footprint."
+    },
+    {
+      "record_uid": "EMDAT:40",
+      "aliases": [
+        "azaguie"
+      ],
+      "support": "RTI video title names Azaguie only; no precise damage site or event date established."
+    },
+    {
+      "record_uid": "EMDAT:23",
+      "aliases": [
+        "indenie"
+      ],
+      "support": "Source report names Indenie intersection on11May2018; local commune flag alone is inconclusive near administrative limits."
+    },
+    {
+      "record_uid": "EMDAT:27",
+      "aliases": [
+        "palmeraie"
+      ],
+      "support": "Detailed scene is Riviera Palmeraie in Cocody; report has wider regional scope. No exact rescue site established."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "records": "../../work/private/documentary_records_PRIVATE.json",
+  "expected_input_sha256": "30c0cff356839611b090b5286b183187e13a402b70896e351058c5513cc151d7",
+  "local_units": "../../data/raw/local_units/Communes_SDUGA.shp",
+  "public_output": "../../results/tables/record_locality_checks_new",
+  "source_locality_checks": [
+    {
+      "record_uid": "CATNAT:12",
+      "municipalities": [
+        "Koumassi"
+      ],
+      "role": "Author-confirmed municipality; exact site not established."
+    },
+    {
+      "record_uid": "EMDAT:22",
+      "municipalities": [
+        "Adjame",
+        "Cocody",
+        "Abobo"
+      ],
+      "role": "Several municipalities named in regional editorial; no unique target."
+    },
+    {
+      "record_uid": "EMDAT:23",
+      "municipalities": [
+        "Adjame"
+      ],
+      "role": "Indenie intersection in11May source; flood footprint not established."
+    },
+    {
+      "record_uid": "EMDAT:24",
+      "municipalities": [
+        "Attecoube"
+      ],
+      "role": "Assistance report municipality; named bus terminus is ceremony venue."
+    },
+    {
+      "record_uid": "EMDAT:27",
+      "municipalities": [
+        "Cocody"
+      ],
+      "role": "Detailed rescue scene at Riviera Palmeraie; report also discusses wider Abidjan."
+    },
+    {
+      "record_uid": "EMDAT:39",
+      "municipalities": [
+        "Yopougon"
+      ],
+      "role": "Author-confirmed market landmark representing affected surroundings."
+    },
+    {
+      "record_uid": "EMDAT:40",
+      "municipalities": [
+        "Azaguie"
+      ],
+      "role": "Video title municipality only; exact damage site/date unresolved."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "domain": "EXTERNAL/primary_terrestrial_domain.tif",
+  "local_units": "EXTERNAL/Communes_SDUGA.shp",
+  "name_field": "SHAPENAME",
+  "flood": "EXTERNAL/flood_reference_classes.tif",
+  "landslide": "EXTERNAL/landslide_reference_classes.tif",
+  "expected_domain_cells": 22496001
+}

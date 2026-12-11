@@ -1,0 +1,14 @@
+{
+  "status": "Local preparation, not a published release",
+  "journal_preview_pages": 24,
+  "numbered_manuscript_pages": 34,
+  "figure_plates": 8,
+  "tables": 10,
+  "text_repetition_condensed": true,
+  "numerical_results_changed": false,
+  "figures_and_tables_changed": false,
+  "author_review_pending": true,
+  "release_archive_requires_refresh_before_publication": false,
+  "release_archive_matches_current_tree_after_packaging": true,
+  "published": false
+}

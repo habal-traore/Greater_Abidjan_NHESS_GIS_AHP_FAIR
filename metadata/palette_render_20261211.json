@@ -1,0 +1,114 @@
+{
+  "criteria": [
+    {
+      "criterion": "slope",
+      "min": 0.0,
+      "max": 60.14008712768555,
+      "internal_boundaries": [
+        1,
+        5,
+        9,
+        14
+      ],
+      "cells": 22496001,
+      "palette": "YlOrBr"
+    },
+    {
+      "criterion": "twi",
+      "min": 2.3518226146698,
+      "max": 25.479137420654297,
+      "internal_boundaries": [
+        7.109238032733598,
+        10.150512218475214,
+        12.823147108975423,
+        15.587941823285984
+      ],
+      "cells": 22496001,
+      "palette": "Purples"
+    },
+    {
+      "criterion": "river",
+      "min": 0.0,
+      "max": 4333.74755859375,
+      "internal_boundaries": [
+        523,
+        1046,
+        1704,
+        2396
+      ],
+      "cells": 22496001,
+      "palette": "BuGn"
+    },
+    {
+      "criterion": "road",
+      "min": 0.0,
+      "max": 11635.9873046875,
+      "internal_boundaries": [
+        1218,
+        2889,
+        4784,
+        7132
+      ],
+      "cells": 22496001,
+      "palette": "BuGn"
+    }
+  ],
+  "rainfall": {
+    "limits_mm": [
+      275.0,
+      575.0
+    ],
+    "range_mm": [
+      281.0925003051758,
+      565.4447092692058
+    ],
+    "valid_native_cells_intersecting_extent": 164,
+    "missing_native_cells_intersecting_extent": 1,
+    "native_cell_values_unchanged": true,
+    "interpolation": "none; projected native cell corners",
+    "palette": "Blues"
+  },
+  "class_counts": {
+    "flood": [
+      1531665,
+      8593356,
+      7294107,
+      4279979,
+      796894
+    ],
+    "landslide": [
+      8102997,
+      12539010,
+      1832588,
+      21353,
+      53
+    ]
+  },
+  "inputs_sha256": {
+    "domain": "b690efbb60065f8376b77583aab345e4dc4dbedff9b6412cb282072cd3cff08b",
+    "states": "39a97ef17a646aa82f8ec668fb342aa80a12d280bff912f3b5f8dc7157105ed5",
+    "slope": "d3eb19b472cd47e3add96e01230e0559cbd402a130cd1c848c763a3836b84b9d",
+    "twi": "2a1751d84a2a1381c2b43705fb381848e9ebd4ac75a9561b2348959fcf2b8691",
+    "landcover": "3743776af64d9e7f0d49a227ec5279b896095aea226e6bb1923651c8895724c6",
+    "river": "b2935956b0afe76ac8648daf1f5984e147525e66536e0be3ca6d06fc722b8051",
+    "road": "bdc1d172b64fa19fb4de003c28e10fcd19a78030b0c15704e740fccb59d5def5",
+    "flood_config": "2c5eaa9362a767d42ce2cc0d9b19e61f8b6cd8ecea399f315ef2994a4a959746",
+    "landslide_config": "6aff09a7a09947c1e028079a996b390ab9f9e4b7bf3bd339d688c4010df08bdb",
+    "flood_classes": "a25432329c77df65a58188f4ffe7a9e1384a08aad9f947d93210b2454daed1af",
+    "landslide_classes": "7457f07bc1b43bf51b9a9c5df18011b9b1eb6492763c6c940edf8cc19cd24692",
+    "rainfall": "33a3c1d107fa82e1d15b55c4c0202065cf933f907dbb75f285e47b3927425755",
+    "communal_summary": "a544d6dc77f82e9b0a5b01e127313dee262e8b2657ad72b54159ad57c5a77e7f"
+  },
+  "all_inputs_unchanged": true,
+  "palette_by_quantity": {
+    "rainfall": "Blues",
+    "slope": "YlOrBr",
+    "twi": "Purples",
+    "distance": "BuGn",
+    "landcover_score": "OrRd",
+    "susceptibility": "cividis_r"
+  },
+  "no_model_or_cohort_change": true,
+  "display_stride_criteria_and_susceptibility": 5,
+  "date": "2026-12-11"
+}

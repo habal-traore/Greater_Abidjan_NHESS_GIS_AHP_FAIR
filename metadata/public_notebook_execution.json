@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-10",
+  "python": "3.13.13",
+  "notebooks": [
+    {
+      "notebook": "00_RUN_ALL.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "28_survey_questionnaire_date_audit.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "29_survey_susceptibility_crossing.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "30_damage-site_presence-area_evaluation.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "31_june_chirps_reconstruction.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "32_asf_dem_provenance_and_resampling.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "33_documented_dem_reference_comparison.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "34_matched-grid_slope_and_twi_comparison.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "35_ahp_judgement_traceability.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "36_source_rights_and_package.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "23_local_cartography_inventory.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "24_historical_2017_source_versions.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "25_documentary_evidence_consolidation.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "26_external_inventory_accessibility.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "27_named_sector_documentary_review.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "offline audit and recipe inspection only; no GIS/private processing"
+    },
+    {
+      "notebook": "37_GIS_replay_record.ipynb",
+      "status": "executed",
+      "cells": 1,
+      "scope": "Read/check aggregate record of completed CLI replay; does not execute GIS inside this cell"
+    },
+    {
+      "notebook": "38_D8_flat_routing_diagnostic.ipynb",
+      "status": "executed",
+      "cells": 2,
+      "scope": "Aggregate inspection and disabled GIS execution switch; full GIS controls were run separately from CLI"
+    }
+  ],
+  "executed_notebooks": 17,
+  "private_inputs_read": false,
+  "network_used": false,
+  "GIS_chains_rerun": false,
+  "public_source_notebooks_outputs_cleared": true,
+  "executed_snapshots_outside_repository": true
+}

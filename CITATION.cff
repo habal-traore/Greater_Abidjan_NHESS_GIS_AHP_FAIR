@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this software repository and pin the commit used. No archival DOI has been assigned."
+title: "Greater Abidjan: flood and landslide susceptibility and potential exposure - reproducibility software"
+type: software
+version: "0.7.0"
+authors:
+  - family-names: "Traoré"
+    given-names: "Habal Kassoum"
+license: MIT
+# Software contributor list to confirm before release; do not infer code authorship from manuscript coauthorship.
+repository-code: "https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR"
+url: "https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR"

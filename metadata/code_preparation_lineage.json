@@ -1,0 +1,562 @@
+[
+  {
+    "public_path": "scripts/python/audit_ahp_matrices.py",
+    "source_sha256": "6cf70fab34fd646d9573ccde19bfa7f1adede854a62eb6c8a186166c57b0673f",
+    "prepared_sha256": "6cf70fab34fd646d9573ccde19bfa7f1adede854a62eb6c8a186166c57b0673f",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/audit_catnat_baseline_support.py",
+    "source_sha256": "c7b881f98181eb8f7642262f22e543aae1ae7bbed6ee12fa646902edc211b6f8",
+    "prepared_sha256": "c7b881f98181eb8f7642262f22e543aae1ae7bbed6ee12fa646902edc211b6f8",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/audit_crowdsourcing_chronology.py",
+    "source_sha256": "c4cec9bbed39d87d57111e9ec765842e1dbe93b55a83406912cc571ee15cb93f",
+    "prepared_sha256": "c4cec9bbed39d87d57111e9ec765842e1dbe93b55a83406912cc571ee15cb93f",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/audit_episode_review.py",
+    "source_sha256": "da81c1678a465eb24145c6fe762d25634125d705c78b88932609c2cebdfe81b1",
+    "prepared_sha256": "da81c1678a465eb24145c6fe762d25634125d705c78b88932609c2cebdfe81b1",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/audit_exposure_archives.py",
+    "source_sha256": "21595c04a81db88ff97efec429848a52c545d4c08673c80b427f1631c97d0864",
+    "prepared_sha256": "21595c04a81db88ff97efec429848a52c545d4c08673c80b427f1631c97d0864",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/audit_notice_omission_sensitivity.py",
+    "source_sha256": "d6167858dd72009026a93e28353d705f60603b65e3005522e8b8fad7b913cf94",
+    "prepared_sha256": "d6167858dd72009026a93e28353d705f60603b65e3005522e8b8fad7b913cf94",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/build_exposure_synthesis.py",
+    "source_sha256": "b5eb8e0afb7ddb3854845f177876d15fa91ed79f1cfc705aff1933bb92f28937",
+    "prepared_sha256": "45f3395a3f57f5ac929bfca65e8b59174dbdedfe01c885c4d8f7c1799bf41c4a",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/build_observation_dependency_registry.py",
+    "source_sha256": "54e098adc633de400fb597ff72edeba7656d794638c93a722ab5162986193c22",
+    "prepared_sha256": "54e098adc633de400fb597ff72edeba7656d794638c93a722ab5162986193c22",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/build_reconciliation.py",
+    "source_sha256": "0458af0e31be79c4b55aa5571116a526b30160c7e06da25a8371b688dbc07b0d",
+    "prepared_sha256": "0458af0e31be79c4b55aa5571116a526b30160c7e06da25a8371b688dbc07b0d",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/check_crowd_chronology_parser.py",
+    "source_sha256": "855ebb9e37328308b9b2f6551008a0fcad614a38374bd6a47213e537fa586ef9",
+    "prepared_sha256": "855ebb9e37328308b9b2f6551008a0fcad614a38374bd6a47213e537fa586ef9",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/check_preparation.py",
+    "source_sha256": "775865a2d7828f5b555ab2555a6d3991fef6efe6365515e766a9fc41c5f388ae",
+    "prepared_sha256": "4ada60eb5f43fff9f9bd78ca79f2671b42bacc78494092aa498de61d441dea91",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/classify_crowd_hazard_support.py",
+    "source_sha256": "24c1130319b8af722310516769e1f340c43a07f95a86474577d887c13faf6053",
+    "prepared_sha256": "24c1130319b8af722310516769e1f340c43a07f95a86474577d887c13faf6053",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/compile_external_candidates.py",
+    "source_sha256": "7ae3c16b9dbc037e11ce351cd878cb01694129170760c5aac0d18ba7ec636ec6",
+    "prepared_sha256": "7ae3c16b9dbc037e11ce351cd878cb01694129170760c5aac0d18ba7ec636ec6",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/consolidate_evaluation_status.py",
+    "source_sha256": "23527f55fe9a59bbefb8fd987e58d88d50b7e01b8b6848ed3f14d5ee85dd73fe",
+    "prepared_sha256": "23527f55fe9a59bbefb8fd987e58d88d50b7e01b8b6848ed3f14d5ee85dd73fe",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/criterion_scoring.py",
+    "source_sha256": "d5e0176f7372e306caea3bd2ed140c36032bd92891df8e866e37ebec35f06d40",
+    "prepared_sha256": "d5e0176f7372e306caea3bd2ed140c36032bd92891df8e866e37ebec35f06d40",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/evaluate_author_site_concordance.py",
+    "source_sha256": "c30221268c1832d4fcc0d5eb87389a4fe5a8ea81214e218b2a2328169a2db784",
+    "prepared_sha256": "c30221268c1832d4fcc0d5eb87389a4fe5a8ea81214e218b2a2328169a2db784",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/fetch_official_study_boundaries.py",
+    "source_sha256": "fb1c06e0b767f21ad24397bd95cede5f91a0f5116eaae713efdd1473ee9678da",
+    "prepared_sha256": "fb1c06e0b767f21ad24397bd95cede5f91a0f5116eaae713efdd1473ee9678da",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/fetch_verified_source.py",
+    "source_sha256": "31c34303e609fc92f2cd52b6fcde6a9ed2b90051bd7f69501fd52feda76dfb50",
+    "prepared_sha256": "31c34303e609fc92f2cd52b6fcde6a9ed2b90051bd7f69501fd52feda76dfb50",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/flood_sensitivity.py",
+    "source_sha256": "3d2cf797255d85c183f3babf671a0e64402cc16e2eae9e0e828efd9b7ba4728f",
+    "prepared_sha256": "3d2cf797255d85c183f3babf671a0e64402cc16e2eae9e0e828efd9b7ba4728f",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/replay_public_validation.py",
+    "source_sha256": "91465d442d52c22b912cb8223fa9f6900691b60475f0c61ba2fdd4bdac8d4904",
+    "prepared_sha256": "91465d442d52c22b912cb8223fa9f6900691b60475f0c61ba2fdd4bdac8d4904",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/python/review_external_anchor_roles.py",
+    "source_sha256": "bbd3dbea34a58833908a141eabeeab94d70687b0e8881d9b981afd7c0b41aef3",
+    "prepared_sha256": "bbd3dbea34a58833908a141eabeeab94d70687b0e8881d9b981afd7c0b41aef3",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/align_categorical_grid.py",
+    "source_sha256": "c7010a57c9969f2ae681599ff651749cee3c206969b0d8a630f258eeda6d22ed",
+    "prepared_sha256": "f6b883ae8c3bbaa2a7e015c2011b375909613240fcdea42aeb91d273dfa2811a",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/audit_documentary_versions.py",
+    "source_sha256": "e1565d2eafb51615ccbd6ede7078521cec78335abbf3558f512cd4925a8710a1",
+    "prepared_sha256": "e1565d2eafb51615ccbd6ede7078521cec78335abbf3558f512cd4925a8710a1",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/audit_grouped_flood_observation.py",
+    "source_sha256": "36d572d9761c1ec380ca2a9b918d512c5498336e5e2d32a8db1c08b7ddda8177",
+    "prepared_sha256": "36d572d9761c1ec380ca2a9b918d512c5498336e5e2d32a8db1c08b7ddda8177",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/audit_record_localities.py",
+    "source_sha256": "837b90de89c52ac04b430c10bebca190852f007393ac01d5ffaac8d4999edb98",
+    "prepared_sha256": "837b90de89c52ac04b430c10bebca190852f007393ac01d5ffaac8d4999edb98",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/audit_site_anchor_distances.py",
+    "source_sha256": "37fdf5a378b3718ca19d1482e1b19eaec85c65d9051d29fd6bca14ad04d0f884",
+    "prepared_sha256": "37fdf5a378b3718ca19d1482e1b19eaec85c65d9051d29fd6bca14ad04d0f884",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/audit_terrain_provenance.py",
+    "source_sha256": "0740411c2eecddd3a4ec0d4c35d11ebdae0cf88c9c77026aa1786c75b9affe7b",
+    "prepared_sha256": "0740411c2eecddd3a4ec0d4c35d11ebdae0cf88c9c77026aa1786c75b9affe7b",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/audit_validation_support.py",
+    "source_sha256": "7cae71d328055e15d234aeb5d14d7bcf7c2fc628b02ce6b34b835a87079c3439",
+    "prepared_sha256": "7cae71d328055e15d234aeb5d14d7bcf7c2fc628b02ce6b34b835a87079c3439",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/build_flood_reference.py",
+    "source_sha256": "7e7853661374579e2e9791b2c5021868b44745f174586bf27ff23bdccafee0b2",
+    "prepared_sha256": "8c9c02ec7ffde8913f683673a5a3b1c44216b31cacb71d8c29e71d1f5127f1d0",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/build_reference_susceptibility.py",
+    "source_sha256": "231faad39c9d0217443e43ab7a6fb9dd4e6d78171d83a4a0d70ec8cd700d2bdf",
+    "prepared_sha256": "917610c14830393fa9b1a67a81b872e8cf61799594bfc56c8422e0bdcc84659b",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/build_site_review_maps.py",
+    "source_sha256": "eb2ebaf0bc92059dfbbe3c8fd94734d564a3eef3ee33ed188259b0fba607852e",
+    "prepared_sha256": "eb2ebaf0bc92059dfbbe3c8fd94734d564a3eef3ee33ed188259b0fba607852e",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/compare_observation_weighting.py",
+    "source_sha256": "7a62bb84b0cbec0ae405624968ce3266c7d06fcbc1144bd3281bb725010a44c9",
+    "prepared_sha256": "7a62bb84b0cbec0ae405624968ce3266c7d06fcbc1144bd3281bb725010a44c9",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/compare_population_on_domain.py",
+    "source_sha256": "c52c6aaae6c3ec96d0f0e5d8ed670be623ec8ca93d8cc261e397978723aeb895",
+    "prepared_sha256": "6faf30394445ea8d68b6ec9369c766313e67525264df288692d0d69f0a167f14",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/create_primary_domain.py",
+    "source_sha256": "beae49a2ea9f31b02001d70d63122c28b8f9f5f64a40c7ec9de2d874c23ea2e8",
+    "prepared_sha256": "aceed959a9b74e2c40d24ef904f3f058c60cf5821c6dcee411752a0b92756826",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/exposure_building_records.py",
+    "source_sha256": "e207c829b67256e927099d1db84c30ef43f61f5791cf4399063e7063d3a6b781",
+    "prepared_sha256": "9622bc7bcba4127d08e080289cd1a18651420567d0372c5ea0176940b31415e2",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/exposure_health_records.py",
+    "source_sha256": "86fb26a6441bb20a50e1389971ca183827c3d9c7b3dc644138b36318116dd10e",
+    "prepared_sha256": "c78f6c15dafc8f01a056871a89bc22aee08512ca2806e92b0e489d2073ebe8c4",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/exposure_population_records.py",
+    "source_sha256": "09d32a06fb223b968cd9326a63625153f63679fcfdcbea874df486e3b50d53b3",
+    "prepared_sha256": "3027c049374f83559b928de5b50e1ef0e3a55099f3e877f27050d489b4afe63c",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/match_external_landmarks.py",
+    "source_sha256": "43a1a0e90a00322e7feee0403875073936c09449b1b98dde5b584e9436bd504d",
+    "prepared_sha256": "43a1a0e90a00322e7feee0403875073936c09449b1b98dde5b584e9436bd504d",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/presence_area_diagnostic.py",
+    "source_sha256": "00516d6637de3c355f192bb2c257af284baf548fb7cb77104a96475a703db4c8",
+    "prepared_sha256": "00516d6637de3c355f192bb2c257af284baf548fb7cb77104a96475a703db4c8",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/reference_sensitivity.py",
+    "source_sha256": "7afc5ab046ee37590da2e575a003cc553ca361f6757152a0d221b13b28470415",
+    "prepared_sha256": "7afc5ab046ee37590da2e575a003cc553ca361f6757152a0d221b13b28470415",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/render_reference_map.py",
+    "source_sha256": "4cf89edaffcc0957294a6ff58a29f890ea624c382352b159297d5455413bbcc6",
+    "prepared_sha256": "9be576e181e8a83c515c6e2b6e616a9e1f56da681619e87694bf1a4499dc5bdd",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/render_revision_criteria.py",
+    "source_sha256": "872ed83389b2021962eed13d9b5534f364e2a261fbae95c3606002f8de9776ae",
+    "prepared_sha256": "f1284cb7cffe437846018b57be1db93a8e2c79ba26dfb3e643c84046a7dcb4e3",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/render_revision_location.py",
+    "source_sha256": "a624b0176922097c5a614fd48aca4e86b2b900dd1747a9dbd10bdc4fbb7284a3",
+    "prepared_sha256": "ff73d00d7a413c7cd4c999904605e9e92dda8b5c62dbd3ef622d5d5820e9a559",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "arcgispro/render_study_area_shapefiles.py",
+    "source_sha256": "eee196ea482c3b39a8beb06ea15fa250beab131b6971c13fdc5c1841a8f0ee78",
+    "prepared_sha256": "47f5d72ef18b32db08d3fd17aa7f5ec8c1fdc904335afc3e0baffe3427928285",
+    "kind": "existing portable analysis code",
+    "execution": "Conditional on documented inputs; not all workflows rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_inventory_search_20261210/audit_survey_eligibility.py",
+    "source_sha256": "85dd3f777bf3f83b26943c59f9e57c38554e10e69ea5188e0e743a2042a968b6",
+    "prepared_sha256": "64aafcfa90d0314fdeac589aa76ea6cc26abbd03d45ed7f866c46cad0c0f6b05",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_inventory_search_20261210/inspect_questionnaire_dates.py",
+    "source_sha256": "0b8cd2a45cf033eeb6b63eb87e817a36c5b2a2ff7177709b357ae3abee695918",
+    "prepared_sha256": "89afa872d2901b96712877b2fb8e0c1906d4fe299f9b24940208834d4568a8d1",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_inventory_search_20261210/cross_survey_susceptibility.py",
+    "source_sha256": "d7d32e27152b829cc90892500c3fa8485f78d9ba479cef8dce5cc365b3f8ae81",
+    "prepared_sha256": "28dcd9ddb7d55f4cf066768652d8341f130c40e7625557c31e6cac5625415338",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_inventory_search_20261210/evaluate_confirmed_survey_sites.py",
+    "source_sha256": "076355978afacea997d00189c5090dea301fcdcf8eefd60149d62eccd766dcaa",
+    "prepared_sha256": "e59523ea55d30072336ca7ed473e02e297b7ef7b0bfc5690b7b4b788f3953e49",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_rainfall_revision_20261210/reconstruct_june_climatology.py",
+    "source_sha256": "53c6dc8eba6f513fe3b4eef63f442be2e5a0474980910cbae1fbb8c1e8c57ae4",
+    "prepared_sha256": "f1d140984f646348d35f4e415635765f293f615b9b5834c72ccb1dd0fb6e2245",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_rainfall_revision_20261210/map_june_climatology.py",
+    "source_sha256": "c367771d90878cb2a523dab20c9a4a0851bdbced3399299b7bb0092dcdfec598",
+    "prepared_sha256": "e81e5a2ed30298378f035358c215ad4d6bce6dc8e8eb7af534dd83115e20308f",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_rainfall_revision_20261210/audit_rainfall_sources.py",
+    "source_sha256": "422232e6dd3731926345f2b902cb986ec0cd7398eb50300f0b4cad95d530b1d9",
+    "prepared_sha256": "9d807734e7a9d21ffd43fc0394eccf40bb627ed566caf24510c7cb8ac41dd9e3",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_provenance_20261210/audit_dem_lineage.py",
+    "source_sha256": "7641a70f56fbbbc4f4737a1738cf4952ea976463c160a48dbed56a0becaaef90",
+    "prepared_sha256": "24d9fbfdf28304dc3dd65915bf9e1e61c0613143cfbaf5db0e0745d5dd4093f4",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_provenance_20261210/inspect_raster_functions.py",
+    "source_sha256": "3d166764d9f988660b178c15cb39d173215b0595ebc40cb03a6a1f8cf24a1a59",
+    "prepared_sha256": "32d28fd7cf39a2b334489f49c1a53d2b74422c74bf987412f16116fcf445ebbe",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_dem_clip.py",
+    "source_sha256": "de22292341e8d237010da1aca8efd217e2527c3bb8225b49db2fb455bf49ccb2",
+    "prepared_sha256": "699782502c227a7371d8b875a7a79d2ce3753f537b5526817306dd258a4eeada",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_fill_grid.py",
+    "source_sha256": "b131bf44560c78351aff1727b3a0f4138d87fe27cdcf0e8e107ba121ff24426d",
+    "prepared_sha256": "896eaa3daf62c9df6190ed53e90b9ed90558188ae11de0b8c625331f1bd841ab",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_provenance_20261210/fetch_asf_dem_guides.py",
+    "source_sha256": "d511dfd611d6cfe7affbcd7bad58238b1e8cb97b5819ae1282bc1a65c86980b8",
+    "prepared_sha256": "24cc3d7617185df12220dc859bb436f557ada55b048cc021e524a3f50c6e37dc",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/acquire_reference.py",
+    "source_sha256": "c76ce5b848351fa8bdb3c30917b8de354b261fb161660a3b544a15302b0dbd16",
+    "prepared_sha256": "4aea378a232a6f3540f1883b2c25d600bcab12e733ed0ee8afbf9a11d85c8c32",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/compare_dem_reference.py",
+    "source_sha256": "ffce03f7591da208d4e91f5fe6516d7a2a3f459fa8216a41d5bee7f2be86939e",
+    "prepared_sha256": "d2def15e057a53defb85a022da58c46531af9266f81406f997c0ee722a0abc8b",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/check_geoid_conversion.py",
+    "source_sha256": "3394296c94874ff36338e3e874b7243b24300348b3570857f86e7424aeba2590",
+    "prepared_sha256": "29e14bb9cee2824b6b3f4e33897800f2624780a65e6dd473226fb776f599b2ee",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/prepare_common_grids.py",
+    "source_sha256": "655fdecc279d8e8a4947467e0c8953a5b87d417294f652e2c0979d177b9a6dbb",
+    "prepared_sha256": "74d487d2e72579a78434f7bdb9b00ef70b36b08f9b08265963872c5681a95bfe",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/check_geoid_projection.py",
+    "source_sha256": "903d2e09099c8fc6daae4b1c774cdf6cc26729a7952459807bd422ae8cc48012",
+    "prepared_sha256": "5ae344e68ec3010aa8f81f420a46704451762a856ce440c9c72b13bdb86cd281",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/derive_common_terrain.py",
+    "source_sha256": "43e784726bb9dcf9eda4a4430e4734f19b8b446038e9d38d2053f4a2067833ab",
+    "prepared_sha256": "5741dbba936947082db2a629fe66b15cb9827ac4e768c2383e5c6b1b3e1d3e53",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/compare_derivatives.py",
+    "source_sha256": "89433305bfeaaaefbd5cd522b474a767f2cf8c690b28b70d93892043c051084b",
+    "prepared_sha256": "792d009f8f64656aad9daa34761171493035e00287f28a102b18ef23ec070746",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_AHP_justification_20261210/audit_AHP_rationale.py",
+    "source_sha256": "bf159d1d75efb6aba1224a4d3ade27ca9b2baa83863e0287a33302b90f9de048",
+    "prepared_sha256": "dd6e422ba5665f2e55cc062084b046075caa8ae72ada6e1c28cacb5e415b36bd",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_validation_response_finalisation_20261210/audit_presence_area.py",
+    "source_sha256": "3c8d0f617c85488ee39a6419e61750add7780140464d30ecdf70e79cbfa15089",
+    "prepared_sha256": "621e76dda7c83e4e4c6bc4e06ea2866af45d723727c2347c933f05eb1cfc1c57",
+    "kind": "2026-12-10 numerical/GIS recipe",
+    "execution": "Requires explicit external workspace and local inputs; code port not yet end-to-end rerun"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_cartographie_E_audit/audit_cartographie_e.py",
+    "source_sha256": "a89a4f8c4ee7dda41cc9362c1a386190c157ea472e08ac7f9e92ed7fbea5d38e",
+    "prepared_sha256": "dec2b2f7292d8697d328f9ae2dafc5bb3b9dfc6c26f6d7771ac6c2142455d101",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_cartographie_E_audit/check_cartographie_arcgis.py",
+    "source_sha256": "2bdabc7236fef2299ed00aaa016d88b5137b0b76638a6516b119b5cc9f8836cc",
+    "prepared_sha256": "919402552d8350c3dc7deed69f4567f8e494d2a063410ff22a892d1ccca957e0",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_cartographie_E_audit/resolve_2017_versions.py",
+    "source_sha256": "1b0b54a8fc0411df6f7f7b48a3362ee6ce210da7b3cf491f389542deee8f8709",
+    "prepared_sha256": "18be52078067e9d752c7aa34ae5697d2dc7beec7f7380b63168e88ec62d01795",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "source_sha256": "8cc1ab189cd579852ca47dcd50b2f30a680e65ccfe564b6e81d83d0da513e620",
+    "prepared_sha256": "f7c5c3a47cb30332053e90e5e502cd9d96229aa9dc62cfb3ca347c351300b348",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/inspect_thesis_inventory.py",
+    "source_sha256": "f59a69c728e8e76d198ef5d65c5add71023edb8c64e6e29052f9cb80fcb14a37",
+    "prepared_sha256": "f7d3c132db0c7a9c26672e07a27ef12ac6e932d69cd2f9271175bb7006bdac97",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/record_thesis_review.py",
+    "source_sha256": "1349de251b2a168be9ead9edcb23a694ace58b2ed7b413c6d096b2fe10affb4d",
+    "prepared_sha256": "3a2ef075e379b9a4519a38e5a78f6d103340ef5e34b3c124942cf6eb56573f67",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/verify_inventory_access_live.py",
+    "source_sha256": "5ab06b56a284f30875e1382668c50cc9787136fb64a2575f53004c0b2f495e8a",
+    "prepared_sha256": "7756a6bcbfa1b6d5da87031fd8ab9c88bb47d8fb6efbe07957901fc71e0e73b9",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "scripts/workflows/NHESS_validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "source_sha256": "5af6f2ea186943eb1bd98a45819c0ae5f7d76425d418475396ba7f7fec1f9f7d",
+    "prepared_sha256": "8555b13a2bd8acb960c64c6f4f7cf2b1054a71d1a7921f0ad3d33692c3b8d08a",
+    "kind": "Intermediate 23-27 workflow; absolute paths and embedded record data externalised",
+    "execution": "Conditional; no private source data bundled"
+  },
+  {
+    "public_path": "arcgispro/rebuild_network_distance.py",
+    "prepared_sha256": "e5d165ce3aa32ce74e556b161eec6de1d906c219d521e358c90dd90925f0355d",
+    "source_sha256": "e5d165ce3aa32ce74e556b161eec6de1d906c219d521e358c90dd90925f0355d",
+    "kind": "GIS replay export/reconstruction tool",
+    "execution": "Executed in the author-local isolated GIS replay; historical native D8 not exact"
+  },
+  {
+    "public_path": "arcgispro/rebuild_landcover.py",
+    "prepared_sha256": "4117123541e11cb9301952e84535cc82eb99ea8b958ae179097166867450c0fd",
+    "source_sha256": "4117123541e11cb9301952e84535cc82eb99ea8b958ae179097166867450c0fd",
+    "kind": "GIS replay export/reconstruction tool",
+    "execution": "Executed in the author-local isolated GIS replay; historical native D8 not exact"
+  },
+  {
+    "public_path": "arcgispro/prepare_domain_review.py",
+    "prepared_sha256": "5a82e8f9234414026a8dbeb0de575f69d251ca47325c76e49494121cf87fdbe6",
+    "source_sha256": "5a82e8f9234414026a8dbeb0de575f69d251ca47325c76e49494121cf87fdbe6",
+    "kind": "GIS replay export/reconstruction tool",
+    "execution": "Executed in the author-local isolated GIS replay; historical native D8 not exact"
+  },
+  {
+    "public_path": "arcgispro/compare_jrc_water_reference.py",
+    "prepared_sha256": "e168e1d08e3979c5f262d2bec6daea8da4f75506694a6de8639184de915d646e",
+    "source_sha256": "e168e1d08e3979c5f262d2bec6daea8da4f75506694a6de8639184de915d646e",
+    "kind": "GIS replay export/reconstruction tool",
+    "execution": "Executed in the author-local isolated GIS replay; historical native D8 not exact"
+  },
+  {
+    "public_path": "arcgispro/rebuild_adopted_terrain.py",
+    "prepared_sha256": "c8521ef245611a1d87e0d7a6b57588be6644aaea3b1471c30ec5519ff319e46a",
+    "source_sha256": "c8521ef245611a1d87e0d7a6b57588be6644aaea3b1471c30ec5519ff319e46a",
+    "kind": "GIS replay export/reconstruction tool",
+    "execution": "Executed in the author-local isolated GIS replay; historical native D8 not exact"
+  },
+  {
+    "public_path": "scripts/python/render_study_area_editorial.py",
+    "source_sha256": "f23491985c307d642c5eaaf11c7b339347e8fcfe94e3cd39b643df45656048ca",
+    "prepared_sha256": "97c7cd064d4b575bea5cfad62f39dfdf6dc1e840f379e17427abdf94bf5a3805",
+    "kind": "Latest display-only map code, explicit external CLI and relative-config path resolution",
+    "execution": "Original local notebook 43 executed previously. Adapted public renderer not claimed as executed against restricted GIS inputs in this refresh."
+  },
+  {
+    "public_path": "scripts/python/grouped_publication_figures.py",
+    "source_sha256": "c5921143779fa3ce9f27afc382b68fbddb3cb4c9f725031b9ff327c0a64768d5",
+    "prepared_sha256": "3489d8db1378b5fd90bb72d455941929d50720767c9fbf6c90e9cbcac3f1dc0a",
+    "kind": "Exact current portable renderer, no numerical changes",
+    "execution": "Local notebook 44 executed previously, public guide cleared."
+  }
+]

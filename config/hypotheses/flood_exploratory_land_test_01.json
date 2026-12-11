@@ -1,0 +1,62 @@
+{
+  "id": "flood_exploratory_land_test_01",
+  "status": "Exploratory numerical experiment; score hypotheses not author-validated; not final production or publication",
+  "scope": "Fixed domain_review state 1 only: complete-case candidate land; seasonal/unresolved water and unknown land cover withheld",
+  "does_not_change_production_approval_flags": true,
+  "criteria_order": [
+    "TWI",
+    "Slope",
+    "Land use",
+    "Distance to watercourse",
+    "Distance to Road"
+  ],
+  "twi_breaks": [
+    7.109238032733598,
+    10.150512218475214,
+    12.823147108975423,
+    15.587941823285984
+  ],
+  "slope_breaks": [
+    1,
+    5,
+    9,
+    14
+  ],
+  "river_breaks": [
+    523,
+    1046,
+    1704,
+    2396
+  ],
+  "road_breaks": [
+    1218,
+    2889,
+    4784,
+    7132
+  ],
+  "landcover_scores": {
+    "11": 5,
+    "21": 3,
+    "31": 1
+  },
+  "wetland_scores_tested": [
+    2,
+    4
+  ],
+  "normalisation": "(score - 1) / 4",
+  "fixed_index_class_breaks": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "index_class_meaning": "Equal-width diagnostic index intervals; not calibrated hazard/probability thresholds",
+  "numerical_rounding_before_comparison_decimals": 12,
+  "weights_design": "flood_sensitivity_scenarios.json",
+  "limitations": [
+    "Does not resolve seasonal or unresolved-water scores",
+    "No validation or predictive accuracy claim",
+    "No change to the original rasters or published results",
+    "Class-score hypotheses and distance/slope/TWI thresholds remain provisional"
+  ]
+}

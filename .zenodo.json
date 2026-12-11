@@ -1,0 +1,21 @@
+{
+  "title": "Greater Abidjan GIS-AHP reproducibility software",
+  "upload_type": "software",
+  "description": "Initial public source code for separate flood and landslide susceptibility and potential exposure assessment. MIT applies to original code, documentation uses CC BY 4.0, third-party data retain their terms. Raw sources, private records, geometries and generated figures are excluded. Production recipes require external inputs.",
+  "creators": [
+    {
+      "name": "Traoré, Habal Kassoum"
+    }
+  ],
+  "license": "MIT",
+  "version": "0.7.0",
+  "keywords": [
+    "NHESS",
+    "AHP",
+    "Greater Abidjan",
+    "FAIR",
+    "susceptibility",
+    "exposure"
+  ],
+  "notes": "GitHub source repository: https://github.com/habal-traore/Greater_Abidjan_NHESS_GIS_AHP_FAIR. No Zenodo archive or DOI assigned. Additional software contributors and final manuscript review remain to confirm."
+}

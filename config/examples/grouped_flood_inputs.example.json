@@ -1,0 +1,10 @@
+{
+  "records": "../../data/private/documentary_records_PRIVATE.json",
+  "decisions": "../../metadata/crowd_hazard_decisions.json",
+  "group_id": "CROWD_RUE_PRINCESSE_REPORTED_20170611",
+  "domain": "../../data/derived/primary_terrestrial_domain.tif",
+  "flood_index": "../../data/derived/flood_reference_index.tif",
+  "flood_classes": "../../data/derived/flood_reference_classes.tif",
+  "public_output": "../../results/tables/grouped_flood_observation_new",
+  "private_output": "../../work/grouped_flood_observation_private_new"
+}

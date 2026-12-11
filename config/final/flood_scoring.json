@@ -1,0 +1,183 @@
+{
+  "id": "flood_reference_01",
+  "status": "Author-adopted revised reference; not predictively validated",
+  "criteria_order": [
+    "TWI",
+    "Slope",
+    "Land cover",
+    "River distance",
+    "Road distance"
+  ],
+  "matrix": [
+    [
+      1.0,
+      1.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    [
+      1.0,
+      1.0,
+      3.0,
+      5.0,
+      5.0
+    ],
+    [
+      0.2,
+      0.3333333333333333,
+      1.0,
+      2.0,
+      3.0
+    ],
+    [
+      0.2,
+      0.2,
+      0.5,
+      1.0,
+      1.0
+    ],
+    [
+      0.2,
+      0.2,
+      0.3333333333333333,
+      1.0,
+      1.0
+    ]
+  ],
+  "weights": [
+    0.3967222807987014,
+    0.34725678546389793,
+    0.12618689369655547,
+    0.0669780823260394,
+    0.06285595771480575
+  ],
+  "ri": 1.12,
+  "cr_percent": 2.277160341831373,
+  "matrix_provenance": "Revised attribution of comparison pattern to criteria, not merely recomputation of the published labelled matrix",
+  "domain_configuration": "config/final/primary_domain.json",
+  "twi": {
+    "units": "dimensionless",
+    "breaks": [
+      7.109238032733598,
+      10.150512218475214,
+      12.823147108975423,
+      15.587941823285984
+    ],
+    "scores": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "slope": {
+    "units": "degrees",
+    "breaks": [
+      1,
+      5,
+      9,
+      14
+    ],
+    "scores": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "physical_range": [
+      0,
+      90
+    ]
+  },
+  "river": {
+    "units": "metres",
+    "breaks": [
+      523,
+      1046,
+      1704,
+      2396
+    ],
+    "scores": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "road": {
+    "units": "metres",
+    "breaks": [
+      1218,
+      2889,
+      4784,
+      7132
+    ],
+    "scores": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "landcover": {
+    "schema": "verified source level2",
+    "scores": {
+      "11": 5,
+      "12": 5,
+      "13": 4,
+      "14": 2,
+      "21": 3,
+      "22": 2,
+      "23": 2,
+      "24": 3,
+      "31": 1,
+      "32": 2,
+      "33": 4,
+      "41": 4
+    },
+    "labels": {
+      "11": "Urban fabric",
+      "12": "Industrial, commercial and transport units",
+      "13": "Mine, dump and construction sites",
+      "14": "Artificial, non-agricultural vegetated areas",
+      "21": "Arable land",
+      "22": "Permanent crops",
+      "23": "Pastures",
+      "24": "Heterogeneous agricultural areas",
+      "31": "Forests",
+      "32": "Scrub and/or herbaceous vegetation associations",
+      "33": "Open spaces with little or no vegetation",
+      "41": "Wetlands"
+    },
+    "basis": "Mechanistic hypothesis; exact numerical values not established by external literature"
+  },
+  "interval_rule": "Lower inclusive, upper exclusive at internal breaks; exact boundary enters higher class",
+  "normalisation": "(score - 1)/4",
+  "aggregation": "Weighted sum with full precision revised AHP weights, common domain and no local renormalisation",
+  "index_class_breaks": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "index_class_meaning": "Fixed index intervals, not probabilities or calibrated hazard thresholds",
+  "numerical_rounding_decimals": 12,
+  "missing_policy": "NoData outside adopted domain; no score for raw0/51/255",
+  "limitations": [
+    "Revised matrix attribution requires explicit author adoption",
+    "No hydraulic model, inundation depth or return period",
+    "No rainfall trigger or drainage capacity model",
+    "Road distance is a proxy, not drainage measurement",
+    "TWI and slope dependent; ablation sensitivity documented",
+    "LULC numerical scores are prior judgements, not empirical coefficients"
+  ],
+  "predictively_validated": false,
+  "author_scores_adopted": true,
+  "author_decision_date": "2026-12-04",
+  "decision_provenance": "Explicit reply: Oui, retenir cette référence révisée"
+}

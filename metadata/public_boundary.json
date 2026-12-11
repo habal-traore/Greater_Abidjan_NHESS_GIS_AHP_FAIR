@@ -1,0 +1,15 @@
+{
+  "excluded_categories": [
+    "respondent microdata",
+    "GPS coordinates",
+    "documentary record tables",
+    "media/articles",
+    "raw source rasters/vectors",
+    "Esri model weights",
+    "reviewer reports/manuscript",
+    "private executed notebook outputs",
+    "machine-local paths"
+  ],
+  "raw_inputs_bundled": false,
+  "curated_metadata_only": true
+}

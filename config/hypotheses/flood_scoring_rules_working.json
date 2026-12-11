@@ -1,0 +1,75 @@
+{
+  "status": "Working scoring rules; not approved for full raster processing",
+  "interval_rule": "Lower inclusive, upper exclusive at internal breaks; exact internal boundary enters the next class",
+  "slope": {
+    "required_input": "Continuous slope in degrees, not a preclassified 1..4 raster",
+    "physical_range": [
+      0,
+      90
+    ],
+    "internal_breaks_candidate": [
+      1,
+      5,
+      9,
+      14
+    ],
+    "break_origin": "Rounded thresholds reported in the submitted manuscript, held as a candidate; not claimed to be recovered processing thresholds",
+    "direction_for_flood": "decreasing",
+    "scores_low_to_high_slope": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "status": "Direction established; exact class thresholds provisional"
+  },
+  "twi": {
+    "required_input": "Continuous TWI raster",
+    "internal_breaks_candidate": [
+      7.109238032733598,
+      10.150512218475214,
+      12.823147108975423,
+      15.587941823285984
+    ],
+    "break_origin": "Natural-break boundaries saved for 8-TWI.tif in the project; consistent with Table 1 but not the quantile map legend",
+    "direction_for_flood": "increasing",
+    "status": "Candidate thresholds; final classification requires chosen domain and common grid"
+  },
+  "land_cover": {
+    "required_input": "Categorical raster with verified code-to-label mapping",
+    "verified_map_legend_codes": {
+      "11": "Artificial surfaces",
+      "21": "Agricultural areas",
+      "23": "Forest and seminatural areas",
+      "41": "Wetlands",
+      "51": "Water bodies"
+    },
+    "included_scores_pending": {
+      "11": null,
+      "21": null,
+      "31": null,
+      "41": null
+    },
+    "permanent_water_policy": {
+      "status": "Accepted by author on 2026-12-02",
+      "action": "Exclude mapped permanent open water from terrestrial susceptibility scoring and area-statistics denominator; display separately",
+      "scope": "Permanent open water only; wetlands remain a separate included category with provisional scores",
+      "code_mapping": "Code 51 identifies the mapped water class in the corrected raster; permanence remains unverified. Unknown 0 must not be assigned to water.",
+      "implementation_status": "Decision recorded; raster mask not yet applied"
+    },
+    "unmapped_codes_policy": "Stop; never assign an arbitrary low score to 0, 255 or other codes",
+    "status": "Water exclusion accepted; class scores and selected input mapping remain provisional",
+    "selected_reconstructed_codes": {
+      "0": "Unknown",
+      "11": "Artificial surfaces",
+      "21": "Agricultural areas",
+      "31": "Forest and seminatural areas",
+      "41": "Wetlands",
+      "51": "Water bodies"
+    },
+    "selected_working_raster": "local_outputs/landcover_twi_grid_v01.tif",
+    "coding_warning": "The historical map legend above uses forest code 23. Corrected output uses forest code 31; raw source code 23 denotes pastures. Never interchange these schemas."
+  },
+  "normalisation": "(score - 1) / 4 after validating score scale 1..5"
+}

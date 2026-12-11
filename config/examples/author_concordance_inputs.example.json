@@ -1,0 +1,11 @@
+{
+  "plan": "../../metadata/author_concordance_plan.json",
+  "author_reviews": "../../metadata/author_point_review_decisions.json",
+  "hazard_decisions": "../../metadata/crowd_hazard_decisions.json",
+  "support_ledger": "../../work/private/point_support_ledger_PRIVATE.json",
+  "domain": "../../data/derived/primary_terrestrial_domain.tif",
+  "flood_index": "../../data/derived/flood_reference_index.tif",
+  "background_curve": "../../results/figures/exploratory_presence_area/presence_area_curve.csv",
+  "background_provenance": "../../results/figures/exploratory_presence_area/presence_area_diagnostic.json",
+  "public_output": "../../results/figures/author_site_concordance_new"
+}

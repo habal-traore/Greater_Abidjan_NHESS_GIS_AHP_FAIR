@@ -1,0 +1,234 @@
+[
+  {
+    "id": "inventory_search_20261210/audit_survey_eligibility.py",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/audit_survey_eligibility.py",
+    "workspace_group": "NHESS_inventory_search_20261210_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py inventory_search_20261210/audit_survey_eligibility.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "inventory_search_20261210/inspect_questionnaire_dates.py",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/inspect_questionnaire_dates.py",
+    "workspace_group": "NHESS_inventory_search_20261210_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py inventory_search_20261210/inspect_questionnaire_dates.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "inventory_search_20261210/cross_survey_susceptibility.py",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/cross_survey_susceptibility.py",
+    "workspace_group": "NHESS_inventory_search_20261210_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py inventory_search_20261210/cross_survey_susceptibility.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "inventory_search_20261210/evaluate_confirmed_survey_sites.py",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/evaluate_confirmed_survey_sites.py",
+    "workspace_group": "NHESS_inventory_search_20261210_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py inventory_search_20261210/evaluate_confirmed_survey_sites.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "rainfall_revision_20261210/reconstruct_june_climatology.py",
+    "script": "scripts/workflows/NHESS_rainfall_revision_20261210/reconstruct_june_climatology.py",
+    "workspace_group": "NHESS_rainfall_revision_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py rainfall_revision_20261210/reconstruct_june_climatology.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "rainfall_revision_20261210/map_june_climatology.py",
+    "script": "scripts/workflows/NHESS_rainfall_revision_20261210/map_june_climatology.py",
+    "workspace_group": "NHESS_rainfall_revision_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py rainfall_revision_20261210/map_june_climatology.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "rainfall_revision_20261210/audit_rainfall_sources.py",
+    "script": "scripts/workflows/NHESS_rainfall_revision_20261210/audit_rainfall_sources.py",
+    "workspace_group": "NHESS_rainfall_revision_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py rainfall_revision_20261210/audit_rainfall_sources.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_provenance_20261210/audit_dem_lineage.py",
+    "script": "scripts/workflows/NHESS_DEM_provenance_20261210/audit_dem_lineage.py",
+    "workspace_group": "NHESS_DEM_provenance_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_provenance_20261210/audit_dem_lineage.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_provenance_20261210/inspect_raster_functions.py",
+    "script": "scripts/workflows/NHESS_DEM_provenance_20261210/inspect_raster_functions.py",
+    "workspace_group": "NHESS_DEM_provenance_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_provenance_20261210/inspect_raster_functions.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_provenance_20261210/replay_dem_clip.py",
+    "script": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_dem_clip.py",
+    "workspace_group": "NHESS_DEM_provenance_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_provenance_20261210/replay_dem_clip.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_provenance_20261210/replay_fill_grid.py",
+    "script": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_fill_grid.py",
+    "workspace_group": "NHESS_DEM_provenance_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_provenance_20261210/replay_fill_grid.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_provenance_20261210/fetch_asf_dem_guides.py",
+    "script": "scripts/workflows/NHESS_DEM_provenance_20261210/fetch_asf_dem_guides.py",
+    "workspace_group": "NHESS_DEM_provenance_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_provenance_20261210/fetch_asf_dem_guides.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_reference_comparison_20261210/acquire_reference.py",
+    "script": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/acquire_reference.py",
+    "workspace_group": "NHESS_DEM_reference_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_reference_comparison_20261210/acquire_reference.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_reference_comparison_20261210/compare_dem_reference.py",
+    "script": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/compare_dem_reference.py",
+    "workspace_group": "NHESS_DEM_reference_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_reference_comparison_20261210/compare_dem_reference.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "DEM_reference_comparison_20261210/check_geoid_conversion.py",
+    "script": "scripts/workflows/NHESS_DEM_reference_comparison_20261210/check_geoid_conversion.py",
+    "workspace_group": "NHESS_DEM_reference_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py DEM_reference_comparison_20261210/check_geoid_conversion.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "terrain_derivatives_comparison_20261210/prepare_common_grids.py",
+    "script": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/prepare_common_grids.py",
+    "workspace_group": "NHESS_terrain_derivatives_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py terrain_derivatives_comparison_20261210/prepare_common_grids.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "terrain_derivatives_comparison_20261210/check_geoid_projection.py",
+    "script": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/check_geoid_projection.py",
+    "workspace_group": "NHESS_terrain_derivatives_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py terrain_derivatives_comparison_20261210/check_geoid_projection.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "terrain_derivatives_comparison_20261210/derive_common_terrain.py",
+    "script": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/derive_common_terrain.py",
+    "workspace_group": "NHESS_terrain_derivatives_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py terrain_derivatives_comparison_20261210/derive_common_terrain.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "terrain_derivatives_comparison_20261210/compare_derivatives.py",
+    "script": "scripts/workflows/NHESS_terrain_derivatives_comparison_20261210/compare_derivatives.py",
+    "workspace_group": "NHESS_terrain_derivatives_comparison_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py terrain_derivatives_comparison_20261210/compare_derivatives.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "AHP_justification_20261210/audit_AHP_rationale.py",
+    "script": "scripts/workflows/NHESS_AHP_justification_20261210/audit_AHP_rationale.py",
+    "workspace_group": "NHESS_AHP_justification_20261210",
+    "requires_restricted_or_rights_pending_inputs": false,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py AHP_justification_20261210/audit_AHP_rationale.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "validation_response_finalisation_20261210/audit_presence_area.py",
+    "script": "scripts/workflows/NHESS_validation_response_finalisation_20261210/audit_presence_area.py",
+    "workspace_group": "NHESS_validation_response_finalisation_20261210",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "See source read calls and workspace contract; author private snapshots retained separately",
+    "run_command": "python scripts/run_workflow.py validation_response_finalisation_20261210/audit_presence_area.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "cartographie_E_audit/audit_cartographie_e.py",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/audit_cartographie_e.py",
+    "workspace_group": "NHESS_cartographie_E_audit_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py cartographie_E_audit/audit_cartographie_e.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "cartographie_E_audit/check_cartographie_arcgis.py",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/check_cartographie_arcgis.py",
+    "workspace_group": "NHESS_cartographie_E_audit_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py cartographie_E_audit/check_cartographie_arcgis.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "cartographie_E_audit/resolve_2017_versions.py",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/resolve_2017_versions.py",
+    "workspace_group": "NHESS_cartographie_E_audit_PRIVATE",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py cartographie_E_audit/resolve_2017_versions.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "script": "scripts/workflows/NHESS_validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "workspace_group": "NHESS_validation_external_research/evidence_consolidation_20261207",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "validation_external_research/inventory_access_plan_20261207/inspect_thesis_inventory.py",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/inspect_thesis_inventory.py",
+    "workspace_group": "NHESS_validation_external_research/inventory_access_plan_20261207",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py validation_external_research/inventory_access_plan_20261207/inspect_thesis_inventory.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "validation_external_research/inventory_access_plan_20261207/record_thesis_review.py",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/record_thesis_review.py",
+    "workspace_group": "NHESS_validation_external_research/inventory_access_plan_20261207",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py validation_external_research/inventory_access_plan_20261207/record_thesis_review.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "validation_external_research/inventory_access_plan_20261207/verify_inventory_access_live.py",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/verify_inventory_access_live.py",
+    "workspace_group": "NHESS_validation_external_research/inventory_access_plan_20261207",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py validation_external_research/inventory_access_plan_20261207/verify_inventory_access_live.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  },
+  {
+    "id": "validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "script": "scripts/workflows/NHESS_validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "workspace_group": "NHESS_validation_external_research/named_sector_sources_20261209",
+    "requires_restricted_or_rights_pending_inputs": true,
+    "inputs": "External source records and private workspace; no manual record arrays bundled",
+    "run_command": "python scripts/run_workflow.py validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py --config YOUR_EXTERNAL_CONFIG.json --execute"
+  }
+]

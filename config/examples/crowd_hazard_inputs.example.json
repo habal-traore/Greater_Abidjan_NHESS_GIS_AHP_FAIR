@@ -1,0 +1,6 @@
+{
+  "records": "../../data/private/documentary_records_PRIVATE.json",
+  "chronology_ledger": "../../work/crowd_chronology_private_new/crowd_chronology_ledger_PRIVATE.json",
+  "decisions": "../../metadata/crowd_hazard_decisions.json",
+  "public_output": "../../results/tables/crowd_hazard_support_new"
+}

@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "component": "flood_class_areas",
+      "passed": true,
+      "rows": 5,
+      "maximum_absolute_numeric_difference": 5.4569682106375694e-12,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "landslide_class_areas",
+      "passed": true,
+      "rows": 5,
+      "maximum_absolute_numeric_difference": 7.73070496506989e-12,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "population_exposure",
+      "passed": true,
+      "rows": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "health_exposure",
+      "passed": true,
+      "rows": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "building_exposure",
+      "passed": true,
+      "rows": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "reference_sensitivity",
+      "passed": true,
+      "rows": 28,
+      "maximum_absolute_numeric_difference": 7.73070496506989e-12,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "population_common_grid",
+      "passed": true,
+      "rows": 2206,
+      "maximum_absolute_numeric_difference": 0.0,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "survey_presence_area",
+      "passed": true,
+      "rows": 12,
+      "maximum_absolute_numeric_difference": 0.0,
+      "tolerance": 1e-12,
+      "errors": []
+    },
+    {
+      "component": "terrain_derivative_statistics",
+      "passed": true,
+      "rows": 8,
+      "maximum_absolute_numeric_difference": 0.0,
+      "tolerance": 1e-09,
+      "errors": []
+    },
+    {
+      "component": "DEM_reference_statistics",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0,
+      "tolerance": 1e-09
+    }
+  ],
+  "all_passed": true,
+  "scope": "Adopted frozen terrain criteria and exact historical classified land-cover input; separate from fresh D8 reconstruction",
+  "full_from_raw_chain_reproduced": false
+}

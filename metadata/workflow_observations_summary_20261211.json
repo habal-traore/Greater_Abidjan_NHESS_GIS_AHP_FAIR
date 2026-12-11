@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "documentary_input_records": 129,
+  "documentary_input_sources": {
+    "CATNAT": 19,
+    "EMDAT": 51,
+    "CROWDSOURCING": 59
+  },
+  "documentary_plotted_counts": {
+    "flood": {
+      "CATNAT": 13,
+      "EMDAT": 36,
+      "CROWDSOURCING": 19
+    },
+    "landslide": {
+      "CATNAT": 4,
+      "CROWDSOURCING": 1
+    }
+  },
+  "excluded_unclassified_or_invalid": {
+    "other_hazard_review": 4,
+    "no_valid_geometry": 9,
+    "threatened_structural_collapse": 1,
+    "reported_structural_collapse_without_flood_mechanism": 2,
+    "insufficient_local_text_hazard_evidence": 26,
+    "reported_water_mass_or_road_water": 2,
+    "reported_water_rise_unverified_inundation": 8
+  },
+  "classified_outside_study_boundary": 4,
+  "exploratory_flood_subset_record_uids_count": 13,
+  "exploratory_flood_subset_plotted": 13,
+  "exploratory_supports": 6,
+  "road_positions_per_support": 8,
+  "survey": {
+    "flood": {
+      "respondents": 81,
+      "distinct_evaluation_cells": 74,
+      "display_bins_2km": 32,
+      "sum_cells_in_display_bins": 74
+    },
+    "landslide": {
+      "respondents": 22,
+      "distinct_evaluation_cells": 22,
+      "display_bins_2km": 18,
+      "sum_cells_in_display_bins": 22
+    }
+  },
+  "survey_display_bin_size_m": 2000,
+  "survey_original_coordinates_exported_in_figure": false,
+  "model_and_cohort_membership_changed": false,
+  "new_event_or_validation_points_added": 0,
+  "map_not_event_rate_or_hazard_intensity": true,
+  "hazard_classification_rule": "Reuse existing reviewed status and crowdsourcing categories; rising water, threatened collapse and insufficient text are not assigned to a phenomenon by guesswork.",
+  "coordinate_role_caution": "Local database labels do not establish that catalogues supplied these site coordinates; documentary position/date support remains uncertain.",
+  "author_approval_and_source_rights_pending": true,
+  "inputs_sha256": {
+    "documentary_records": "30c0cff356839611b090b5286b183187e13a402b70896e351058c5513cc151d7",
+    "hazard_decisions": "8ee5450f5a1125120ffd5b4054d2233dc139a6604d3af31bad85807250013848",
+    "author_plan": "0371e2f68bdd36ffba655960209ac8c38c1e1ebab96557c84e39e6273e67a43c",
+    "survey_crossing": "e80ad3e803fbc616dfac6d816effc1435eed42c9550d83e1b8c7b768dbc77123"
+  }
+}

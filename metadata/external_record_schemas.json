@@ -1,0 +1,63 @@
+[
+  {
+    "key": "records_cb60238e0c",
+    "script": "record_evidence_consolidation.py",
+    "role": "External documentary source/record table; contents withheld",
+    "columns": [
+      "source_id",
+      "title",
+      "author",
+      "publication_date",
+      "url",
+      "host_role",
+      "pages_reviewed",
+      "support",
+      "admission"
+    ]
+  },
+  {
+    "key": "records_7f694ddb3b",
+    "script": "record_evidence_consolidation.py",
+    "role": "External documentary source/record table; contents withheld",
+    "columns": [
+      "record_uid",
+      "location",
+      "author_period",
+      "new_source_ids",
+      "source_locator",
+      "new_support",
+      "remaining",
+      "final_independent_validation_admitted"
+    ]
+  },
+  {
+    "key": "records_4f03e76d22",
+    "script": "record_thesis_review.py",
+    "role": "External documentary source/record table; contents withheld",
+    "columns": [
+      "pdf_page",
+      "printed_page",
+      "item",
+      "finding",
+      "usable_as_new_validation_geometry"
+    ]
+  },
+  {
+    "key": "records_86619b942a",
+    "script": "review_named_sector_sources_20261209.py",
+    "role": "External documentary source/record table; contents withheld",
+    "columns": [
+      "source_id",
+      "url",
+      "title",
+      "publication_date",
+      "reported_event_date_candidate",
+      "date_basis",
+      "reported_place",
+      "related_record_uids",
+      "support_level",
+      "limitations",
+      "use_decision"
+    ]
+  }
+]

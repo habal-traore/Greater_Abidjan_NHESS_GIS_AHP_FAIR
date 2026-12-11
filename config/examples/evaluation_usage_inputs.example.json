@@ -1,0 +1,9 @@
+{
+  "registry": "../../results/tables/observation_dependency_registry_v02/observation_support_registry.csv",
+  "hazard_decisions": "../../metadata/crowd_hazard_decisions.json",
+  "episode_decisions": "../../metadata/episode_review_decisions.json",
+  "bagnon_support": "../../metadata/author_bagnon_spatial_support.json",
+  "public_output": "../../results/tables/evaluation_usage_new",
+  "author_point_reviews": "../../metadata/author_point_review_decisions.json",
+  "review_date": "2026-12-07"
+}

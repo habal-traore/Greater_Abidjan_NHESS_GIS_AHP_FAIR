@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "version": "0.7.0-preparation.20261211",
+  "python_scripts": 96,
+  "notebooks": 46,
+  "offline_tests_passed": 14,
+  "manuscript_numeric_comparison_groups_passed": 10,
+  "GIS_frozen_input_reference_results_reproduced": true,
+  "full_historical_from_raw_chain_reproduced": false,
+  "native_D8_discrepancy_open": true,
+  "raw_classification_replayed": false,
+  "source_originals_replaced": false,
+  "rights_cleared_for_all_sources": false,
+  "published": false,
+  "DOI_assigned": false,
+  "D8_controlled_followup": true,
+  "native_D8_historical_cause_resolved": false,
+  "current_entry_notebook_executed": true,
+  "historical_public_control_notebooks_executed": 17,
+  "current_refresh_check_report": "package_refresh_checks_20261211.json",
+  "all_source_rights_cleared": false
+}

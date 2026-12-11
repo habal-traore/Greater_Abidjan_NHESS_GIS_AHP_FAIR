@@ -1,0 +1,6 @@
+{
+  "matches": "../../work/landmark_review_private_new/landmark_matches_PRIVATE.json",
+  "decisions": "../../metadata/anchor_role_decisions.json",
+  "public_output": "../../results/tables/anchor_roles_new",
+  "private_output": "../../work/retained_anchors_private_new"
+}

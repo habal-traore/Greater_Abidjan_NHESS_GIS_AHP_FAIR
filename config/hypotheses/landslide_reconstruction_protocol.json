@@ -1,0 +1,34 @@
+{
+  "status": "Reconstruction protocol, no final landslide scores adopted",
+  "inputs": "Continuous slope, continuous TWI, corrected land cover; never exported map TIFF 1..255",
+  "criteria_order": [
+    "Slope",
+    "TWI",
+    "Land use"
+  ],
+  "weight_candidates": {
+    "matrix_upper_triangle_exact_reciprocals": [
+      0.43526146271025895,
+      0.48692218524814046,
+      0.07781635204160062
+    ],
+    "manuscript_reported": [
+      0.487,
+      0.435,
+      0.078
+    ],
+    "saved_applied_history": [
+      0.5,
+      0.3,
+      0.2
+    ]
+  },
+  "matrix_candidate_cr_percent": 1.0855583774108017,
+  "slope_direction": "increasing",
+  "twi_direction": "increasing hypothesis, discuss contributing area and slope dependence",
+  "landcover_scoring": "Must be justified for slope instability; do not copy flood scores automatically",
+  "domain": "Provisional common complete-data land domain for comparisons; final domain pending",
+  "output_classes": "Numeric bounds generated from adopted configuration, not legacy map colors",
+  "validation": "Hazard-specific independently located landslides required; interview/residence locations are not landslide sites",
+  "approved_as_final_model": false
+}

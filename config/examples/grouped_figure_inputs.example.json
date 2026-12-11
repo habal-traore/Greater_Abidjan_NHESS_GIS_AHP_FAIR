@@ -1,0 +1,19 @@
+{
+  "domain": "EXTERNAL_INPUTS/domain.tif",
+  "states": "EXTERNAL_INPUTS/states.tif",
+  "slope": "EXTERNAL_INPUTS/slope.tif",
+  "twi": "EXTERNAL_INPUTS/twi.tif",
+  "landcover": "EXTERNAL_INPUTS/landcover.tif",
+  "river": "EXTERNAL_INPUTS/river.tif",
+  "road": "EXTERNAL_INPUTS/road.tif",
+  "flood_classes": "EXTERNAL_INPUTS/flood_classes.tif",
+  "landslide_classes": "EXTERNAL_INPUTS/landslide_classes.tif",
+  "flood_config": "EXTERNAL_INPUTS/flood_config.json",
+  "landslide_config": "EXTERNAL_INPUTS/landslide_config.json",
+  "communal_summary": "EXTERNAL_INPUTS/communal_summary.csv",
+  "documentary_curves": "EXTERNAL_INPUTS/documentary_curves.csv",
+  "flood_all_curve": "EXTERNAL_INPUTS/flood_all_curve.csv",
+  "flood_recall_curve": "EXTERNAL_INPUTS/flood_recall_curve.csv",
+  "flood_undated_curve": "EXTERNAL_INPUTS/flood_undated_curve.csv",
+  "landslide_curve": "EXTERNAL_INPUTS/landslide_curve.csv"
+}

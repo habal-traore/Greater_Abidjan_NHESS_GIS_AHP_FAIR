@@ -1,0 +1,21 @@
+# Isolated GIS replay - 10 December 2026
+
+The author-local replay executed the packaged tools against authorised inputs in a separate workspace. The source rasters and manuscript reference models were not replaced. This is the same installed ArcGIS3.7.3 environment, not a clean-machine test or independent scientific validation.
+
+Ten comparison groups reproduce the manuscript's adopted frozen-input results: domain, indices/classes, class areas, population/building/health exposure, conditional sensitivity, population-product agreement, survey integrals and reference-DEM/derivative diagnostics. Rainfall and documentary integrals were checked separately. Indices/classes and the primary mask match pixel for pixel; tiny floating distance differences did not change those outputs. TIFF byte hashes may differ because containers differ; masks, grids and pixels were compared separately.
+
+**The complete historical native terrain chain is not reproduced.** Fresh D8 directions differ at182097 cells, all differing interior cells being flat/no immediately lower neighbour. A control on the original filled input produces the same discrepancy; the historical cause is not established. Recomputed TWI changes0.635944% of flood classes and0.827191% of landslide classes with weights/scores/domain fixed. This is a replay diagnostic, not improved accuracy or a replacement of the adopted reference. Locally classified land cover was reused; raw Sentinel-to-classification inference was not rerun without its matching deep-learning dependency. Source rights and fresh-machine recreation remain open.
+
+## Production tool order
+
+1. Reconstruct the ASF mosaic/Clip using the current workspace recipe, then `arcgispro/rebuild_adopted_terrain.py SOURCE_DEM HISTORICAL_TERRAIN_DIRECTORY NEW_OUTPUT`. This comparison explicitly reports the native-routing discrepancy instead of forcing agreement.
+2. `rebuild_landcover.py` reconstructs thematic groups from the classified source; `align_categorical_grid.py` separately aligns level2 categories and groups to the target grid.
+3. `rebuild_network_distance.py SOURCE_LINE_FEATURES REFERENCE_GRID NEW_RASTER NEW_REPORT` reconstructs each uncapped geodesic distance; the source must be vector lines.
+4. `compare_jrc_water_reference.py RAW_JRC GROUPED_COVERAGE NEW_OUTPUT` aligns water categories. `prepare_domain_review.py GROUPED_COVERAGE ALIGNED_WATER TWI SLOPE RIVER_DISTANCE ROAD_DISTANCE NEW_OUTPUT` reconstructs the state partition. Supply a cell-centre boundary raster made from a local geometry copy, then use `create_primary_domain.py STATES BOUNDARY_RASTER NEW_OUTPUT`.
+5. Use the adopted configuration with `build_flood_reference.py` and `build_reference_susceptibility.py`; each CLI declares its inputs. To compare the frozen manuscript result, use its versioned stored terrain inputs; to propagate native replay differences, use the fresh terrain and label it as a different diagnostic variant.
+6. Supply the verified historical source versions to the exposure tools and `reference_sensitivity.py`. Regenerated `class_statistics.csv` must be staged alongside class/index rasters before the survey crossing workflow.
+7. Re-run survey/rainfall/reference-DEM/matched-grid recipes from the workflow registry after their preceding dependencies exist. Do not copy previous analysis outputs and claim they were recalculated.
+
+The actual author-local input paths, commands, full logs, source identity checks, failure/recovery logs, outputs and original executed notebooks are retained outside this public repository. Private respondent/GPS/record-level data and model weights are not added. The package now includes four previously omitted upstream tools and the explicit native-terrain reconstruction tool. Pyproj is a declared dependency: the replay loaded the existing authorised local add-on rather than modifying the ArcGIS base environment. Duplicate building files were distinguished by the historical SHA256 fingerprint; using the other local copy produced a different result and was rejected.
+
+The public report records aggregate outcomes only. Resolve or explicitly version the native-routing discrepancy, review the raw-classification boundary, source licences, contributors and actual repository/archive identifiers before claiming a complete reproducible publication release.

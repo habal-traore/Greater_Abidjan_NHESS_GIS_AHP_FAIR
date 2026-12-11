@@ -1,0 +1,6 @@
+{
+  "historical_registry": "../../results/tables/observation_dependency_registry/observation_support_registry.csv",
+  "decisions": "../../metadata/catnat_baseline_review_decisions.json",
+  "receipts": "../../metadata/catnat_corroboration_receipts.json",
+  "public_output": "../../results/tables/catnat_baseline_support_new"
+}

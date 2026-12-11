@@ -1,0 +1,6 @@
+{
+  "records": "../../work/private/documentary_records_PRIVATE.json",
+  "decisions": "../../metadata/episode_review_decisions.json",
+  "receipts": "../../metadata/episode_source_access_receipts.json",
+  "public_output": "../../results/tables/episode_review_new"
+}

@@ -1,0 +1,10 @@
+{
+  "study_boundary": "../../data/raw/local/limite_SDUGA.shp",
+  "local_units": "../../data/raw/local/Communes_SDUGA.shp",
+  "water": "../../data/raw/local/Lagune_GA.shp",
+  "official_country": "../../data/raw/cntig_cod_ab_civ/civ_admin0.shp",
+  "official_admin1": "../../data/raw/cntig_cod_ab_civ/civ_admin1.shp",
+  "official_capitals": "../../data/raw/cntig_cod_ab_civ/civ_admincapitals.shp",
+  "official_metadata": "../../metadata/study_area_official_cod_provenance.json",
+  "output_directory": "../../results/figures/study_area"
+}

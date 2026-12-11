@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-10",
+  "ASF_retained": true,
+  "adopted_results_changed": false,
+  "software": "ArcGIS Pro 3.7.3 build 1901",
+  "different_direction_cells": 182097,
+  "valid_direction_cells": 24710057,
+  "direction_difference_percent": 0.7369347630400043,
+  "sequential_repeat_pixel_exact": true,
+  "parallel_50_pixel_exact_to_serial": true,
+  "parallel_workers_confirmed_in_log": 4,
+  "force_edge_restores_history": false,
+  "forced_edge_overlap": {
+    "original_discrepancies_retained": 181830,
+    "original_discrepancies_restored": 267,
+    "additional_differences_against_stored": 533411
+  },
+  "flat_diagnostics": {
+    "all_different_valid_cells": 182097,
+    "interior_different_cells": 182097,
+    "different_outer_border_cells": 0,
+    "destinations": {
+      "stored": {
+        "equal_elevation_destination": 182097,
+        "lower_destination": 0,
+        "higher_destination": 0,
+        "NoData_destination": 0
+      },
+      "fresh": {
+        "equal_elevation_destination": 182097,
+        "lower_destination": 0,
+        "higher_destination": 0,
+        "NoData_destination": 0
+      }
+    },
+    "fixed_systematic_sample_n": 3000,
+    "sample_trace_outcomes": {
+      "stored": {
+        "lower_elevation_reached": 2994,
+        "boundary_or_NoData": 6
+      },
+      "fresh": {
+        "lower_elevation_reached": 2994,
+        "boundary_or_NoData": 6
+      }
+    },
+    "both_reach_lower_n": 2994,
+    "same_first_lower_cell_n": 2755,
+    "different_first_lower_cell_n": 239,
+    "sample_is_not_statistical_independent_validation": true
+  },
+  "historical_cause_established": false,
+  "causal_software_version_change_established": false,
+  "fresh_routing_class_change_percent": {
+    "flood": 0.635944139582853,
+    "landslide": 0.8271914639406355
+  },
+  "documentation": {
+    "title": "Esri Flow Direction (Spatial Analyst), ArcGIS Pro 3.6",
+    "url": "https://pro.arcgis.com/en/pro-app/3.6/tool-reference/spatial-analyst/flow-direction.htm",
+    "accessed": "2026-12-10"
+  },
+  "interpretation": "Controlled current-environment runs exclude the tested parallel factor as a sufficient explanation. All differing valid cells route to an equal-elevation neighbour in both rasters; distinct plateau paths may converge or reach different first-lower cells. No historical cause or predictive superiority is established. Traces are a deterministic diagnostic sample, not independent observations or estimated prevalence."
+}

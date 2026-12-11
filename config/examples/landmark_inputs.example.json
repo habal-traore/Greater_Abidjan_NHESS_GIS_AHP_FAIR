@@ -1,0 +1,20 @@
+{
+  "rules": "../../metadata/landmark_matching_rules.json",
+  "local_units": "../../data/raw/local/Communes_SDUGA.shp",
+  "layers": [
+    {
+      "label": "osm_pois",
+      "path": "../../data/raw/local/gis_osm_pois_free_1.shp"
+    },
+    {
+      "label": "osm_worship",
+      "path": "../../data/raw/local/gis_osm_pofw_free_1.shp"
+    },
+    {
+      "label": "osm_roads",
+      "path": "../../data/raw/local/gis_osm_roads_free_1.shp"
+    }
+  ],
+  "public_output": "../../results/tables/landmark_match_new",
+  "private_output": "../../work/landmark_review_private_new"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "Author-adopted primary analysis domain; not approval of weights/scores/validation",
+  "author_decision_date": "2026-12-04",
+  "codes": {
+    "1": "Included complete-data terrestrial domain",
+    "0": "Excluded within study boundary, not a low susceptibility score",
+    "255": "Outside study boundary / NoData"
+  },
+  "cells_included": 22496001,
+  "area_included_km2": 3514.86222844828,
+  "cells_excluded_within_boundary": 2211878,
+  "crs": 32630,
+  "grid": [
+    336063.554376716,
+    570998.6320848895,
+    447236.373114539,
+    629172.490686849,
+    12.499754749024397,
+    12.499754749024396
+  ],
+  "unchanged_relative_to_previous_state1": true,
+  "policy": [
+    "Include mapped wetlands where not permanent water and all criteria available",
+    "Exclude permanent water",
+    "Withhold mapped seasonal or unresolved-water surfaces without assigning susceptibility scores",
+    "Exclude missing/unknown criteria; do not impute low scores",
+    "Retain all exclusions as separately described domain states"
+  ],
+  "sha256": "a55c068d41e05990323027829bf1b93ae32ccd47191d44a8e8ba377140ed4f6b",
+  "checks": [
+    "Reference grid",
+    "Exact stored pixels",
+    "Previous scored domain unchanged"
+  ],
+  "mask_path": "data/derived/primary_terrestrial_domain.tif",
+  "original_state_partition_retained": true
+}

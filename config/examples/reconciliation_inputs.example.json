@@ -1,0 +1,7 @@
+{
+  "records": "../../data/private/documentary_records_PRIVATE.json",
+  "support_ledger": "../../work/validation_private_new/point_support_ledger_PRIVATE.json",
+  "source_checks": "../../metadata/documentary_source_checks.json",
+  "private_output": "../../work/reconciliation_private_new",
+  "public_output": "../../results/tables/reconciliation_new"
+}

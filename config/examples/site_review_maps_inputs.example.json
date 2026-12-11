@@ -1,0 +1,32 @@
+{
+  "records": "../../work/private/documentary_records_PRIVATE.json",
+  "expected_input_sha256": "30c0cff356839611b090b5286b183187e13a402b70896e351058c5513cc151d7",
+  "local_units": "../../data/raw/local_units/Communes_SDUGA.shp",
+  "roads": "../../data/raw/osm/gis_osm_roads_free_1.shp",
+  "pois": "../../data/raw/osm/gis_osm_pois_free_1.shp",
+  "frame_half_width_m": 1500,
+  "private_output": "../../work/private/site_review_maps_new",
+  "public_output": "../../results/tables/site_review_map_summary_new",
+  "cases": [
+    {
+      "record_uid": "EMDAT:27",
+      "context": "Point fourni à Yopougon. Reportage publié le19juin2018 : scène détaillée à RivieraPalmeraie, Cocody, et bilan plus large sur Abidjan. Quel lieu avais-tu visé à Yopougon ?"
+    },
+    {
+      "record_uid": "EMDAT:23",
+      "context": "Point actuellement dans le polygone local de Cocody. Article lié : inondation de l’Indénié le11mai2018 ; les dates brutes indiquent18–19juin. Le nom exact du lieu et le rôle du point restent à préciser."
+    },
+    {
+      "record_uid": "EMDAT:35",
+      "context": "Article KOACI du25juin2020 : plusieurs lieux inondés sont cités dans Abidjan. Quel lieu de cet article correspond au point fourni ?"
+    },
+    {
+      "record_uid": "CATNAT:12",
+      "context": "Tu as confirmé Koumassi. La notice régionale concerne les29–30juin2011 et cite aussi d’autres communes. Quel lieu précis avais-tu vérifié à Koumassi ?"
+    },
+    {
+      "record_uid": "EMDAT:40",
+      "context": "Point situé à Azaguié. La vidéo RTI est publiée le20juin2020 ; cette publication n’établit pas à elle seule la date du sinistre ni le lieu précis des dégâts."
+    }
+  ]
+}

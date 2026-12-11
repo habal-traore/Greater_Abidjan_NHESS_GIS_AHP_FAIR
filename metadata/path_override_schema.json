@@ -1,0 +1,128 @@
+[
+  {
+    "key": "path_0ad2a3885e36",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/audit_cartographie_e.py",
+    "assignment": "OUT",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_a8c9d3b4a893",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/audit_cartographie_e.py",
+    "assignment": "result",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_7e1298a3f201",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/audit_cartographie_e.py",
+    "assignment": "previous_path",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_0ad2a3885e36",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/check_cartographie_arcgis.py",
+    "assignment": "root",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_0ad2a3885e36",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/resolve_2017_versions.py",
+    "assignment": "OUT",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_7e1298a3f201",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/resolve_2017_versions.py",
+    "assignment": "OLD",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_3a8399abfd6d",
+    "script": "scripts/workflows/NHESS_cartographie_E_audit/resolve_2017_versions.py",
+    "assignment": "original_path",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_973167ae03bb",
+    "script": "scripts/workflows/NHESS_DEM_provenance_20261210/replay_dem_clip.py",
+    "assignment": "old",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_5919b960e450",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/audit_survey_eligibility.py",
+    "assignment": "SOURCE",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_dbdf0656acc9",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/audit_survey_eligibility.py",
+    "assignment": "DOMAIN",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_63635587b846",
+    "script": "scripts/workflows/NHESS_inventory_search_20261210/inspect_questionnaire_dates.py",
+    "assignment": "B",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_9d7e5e8ec0cf",
+    "script": "scripts/workflows/NHESS_validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "assignment": "BASE",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "records_cb60238e0c",
+    "script": "scripts/workflows/NHESS_validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "assignment": "sources",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "records_7f694ddb3b",
+    "script": "scripts/workflows/NHESS_validation_external_research/evidence_consolidation_20261207/record_evidence_consolidation.py",
+    "assignment": "rows",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_790316a48043",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/inspect_thesis_inventory.py",
+    "assignment": "ROOT",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_9d7e5e8ec0cf",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/record_thesis_review.py",
+    "assignment": "BASE",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "records_4f03e76d22",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/record_thesis_review.py",
+    "assignment": "rows",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_790316a48043",
+    "script": "scripts/workflows/NHESS_validation_external_research/inventory_access_plan_20261207/verify_inventory_access_live.py",
+    "assignment": "ROOT",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_9d7e5e8ec0cf",
+    "script": "scripts/workflows/NHESS_validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "assignment": "BASE",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "path_7e1298a3f201",
+    "script": "scripts/workflows/NHESS_validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "assignment": "PRIOR",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  },
+  {
+    "key": "records_86619b942a",
+    "script": "scripts/workflows/NHESS_validation_external_research/named_sector_sources_20261209/review_named_sector_sources_20261209.py",
+    "assignment": "rows",
+    "value": "Supply authorised external file/directory or metadata JSON; see source read call"
+  }
+]

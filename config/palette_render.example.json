@@ -1,0 +1,22 @@
+{
+  "domain": "EXTERNAL/primary_terrestrial_domain.tif",
+  "slope": "EXTERNAL/4-Pente_degre.tif",
+  "twi": "EXTERNAL/8-TWI.tif",
+  "landcover": "EXTERNAL/landcover_level2.tif",
+  "river": "EXTERNAL/river_distance.tif",
+  "road": "EXTERNAL/road_distance.tif",
+  "flood_config": "EXTERNAL/flood_scoring.json",
+  "landslide_config": "EXTERNAL/landslide_scoring.json",
+  "flood_classes": "EXTERNAL/flood_reference_classes.tif",
+  "landslide_classes": "EXTERNAL/landslide_reference_classes.tif",
+  "states": "EXTERNAL/domain_review_states.tif",
+  "study_boundary": "EXTERNAL/limite_SDUGA.shp",
+  "local_units": "EXTERNAL/Communes_SDUGA.shp",
+  "water": "EXTERNAL/Lagune_GA.shp",
+  "official_country": "EXTERNAL/civ_admin0.shp",
+  "official_admin1": "EXTERNAL/civ_admin1.shp",
+  "rainfall": "EXTERNAL/CHIRPS_v2_mean_June_1991_2020_native.tif",
+  "communal_summary": "EXTERNAL/communal_class_summary.csv",
+  "communal_script": "EXTERNAL/communal_susceptibility.py",
+  "additional_check_figures": []
+}

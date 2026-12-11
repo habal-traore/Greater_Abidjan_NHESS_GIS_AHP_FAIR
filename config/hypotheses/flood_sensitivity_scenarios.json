@@ -1,0 +1,215 @@
+{
+  "criteria": [
+    "TWI",
+    "Slope",
+    "Land use",
+    "Distance to watercourse",
+    "Distance to Road"
+  ],
+  "reference_status": "Provisional reference approved 2026-12-02",
+  "perturbation_interpretation": "Exploratory design, not an estimated confidence interval; not percentage-point changes",
+  "scenarios": [
+    {
+      "id": "reference_provisional",
+      "weights": [
+        0.3967222807987014,
+        0.34725678546389793,
+        0.12618689369655547,
+        0.0669780823260394,
+        0.06285595771480575
+      ],
+      "purpose": "Author-approved provisional reference; no claim of calibration",
+      "status": "Diagnostic scenario; not final production parameters"
+    },
+    {
+      "id": "without_slope_renormalised",
+      "weights": [
+        0.6077769511256397,
+        0.0,
+        0.1933178176141367,
+        0.10261015485797127,
+        0.09629507640225235
+      ],
+      "purpose": "Remove this criterion and proportionally renormalise the other weights; no new pairwise judgements",
+      "status": "Diagnostic scenario; not final production parameters"
+    },
+    {
+      "id": "without_road_renormalised",
+      "weights": [
+        0.42333116671297133,
+        0.3705479305157017,
+        0.13465047847805017,
+        0.07147042429327684,
+        0.0
+      ],
+      "purpose": "Remove this criterion and proportionally renormalise the other weights; no new pairwise judgements",
+      "status": "Diagnostic scenario; not final production parameters"
+    },
+    {
+      "id": "without_slope_recomputed_ahp",
+      "weights": [
+        0.6159196299766716,
+        0.0,
+        0.19215155588847466,
+        0.09985290977141363,
+        0.09207590436344007
+      ],
+      "purpose": "Remove slope and recalculate AHP on the retained reciprocal submatrix; distinct from proportional renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "reduced_cr_percent": 4.368232275717419,
+      "reduced_ri": 0.9
+    },
+    {
+      "id": "equal_weights",
+      "weights": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "purpose": "Structural benchmark; not a proposed replacement",
+      "status": "Diagnostic scenario; not final production parameters"
+    },
+    {
+      "id": "criterion_1_down",
+      "weights": [
+        0.3447302596094815,
+        0.3771842659149288,
+        0.13706200385238737,
+        0.0727504252531396,
+        0.06827304537006264
+      ],
+      "purpose": "One-at-a-time relative perturbation of TWI by -20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "TWI",
+      "relative_change_before_renormalisation": -0.19999999999999996
+    },
+    {
+      "id": "criterion_1_up",
+      "weights": [
+        0.4410702572673288,
+        0.3217293455135001,
+        0.11691067941880467,
+        0.06205440899223631,
+        0.058235308808130125
+      ],
+      "purpose": "One-at-a-time relative perturbation of TWI by +20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "TWI",
+      "relative_change_before_renormalisation": 0.19999999999999996
+    },
+    {
+      "id": "criterion_2_down",
+      "weights": [
+        0.4263315881685255,
+        0.2985393944621729,
+        0.1356048334048635,
+        0.07197698136100274,
+        0.06754720260343525
+      ],
+      "purpose": "One-at-a-time relative perturbation of Slope by -20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Slope",
+      "relative_change_before_renormalisation": -0.19999999999999996
+    },
+    {
+      "id": "criterion_2_up",
+      "weights": [
+        0.37095869594028114,
+        0.3896466536724646,
+        0.1179921768855245,
+        0.06262845138474939,
+        0.05877402211698042
+      ],
+      "purpose": "One-at-a-time relative perturbation of Slope by +20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Slope",
+      "relative_change_before_renormalisation": 0.19999999999999996
+    },
+    {
+      "id": "criterion_3_down",
+      "weights": [
+        0.4069937358550012,
+        0.3562475395443258,
+        0.10356317810656654,
+        0.06871219809333137,
+        0.06448334840077506
+      ],
+      "purpose": "One-at-a-time relative perturbation of Land use by -20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Land use",
+      "relative_change_before_renormalisation": -0.19999999999999996
+    },
+    {
+      "id": "criterion_3_up",
+      "weights": [
+        0.38695651273125964,
+        0.3387086665635467,
+        0.14769679254385584,
+        0.06532934100432368,
+        0.06130868715701425
+      ],
+      "purpose": "One-at-a-time relative perturbation of Land use by +20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Land use",
+      "relative_change_before_renormalisation": 0.19999999999999996
+    },
+    {
+      "id": "criterion_4_down",
+      "weights": [
+        0.4021087757357519,
+        0.351971662866276,
+        0.12790019566348862,
+        0.054309981543825124,
+        0.06370938419065839
+      ],
+      "purpose": "One-at-a-time relative perturbation of Distance to watercourse by -20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Distance to watercourse",
+      "relative_change_before_renormalisation": -0.19999999999999996
+    },
+    {
+      "id": "criterion_4_up",
+      "weights": [
+        0.39147818912271937,
+        0.34266655570817744,
+        0.12451888645098334,
+        0.07931127536509004,
+        0.062025093353029845
+      ],
+      "purpose": "One-at-a-time relative perturbation of Distance to watercourse by +20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Distance to watercourse",
+      "relative_change_before_renormalisation": 0.19999999999999996
+    },
+    {
+      "id": "criterion_5_down",
+      "weights": [
+        0.4017730467258917,
+        0.3516777943784353,
+        0.12779340912053774,
+        0.06783079625831424,
+        0.05092495351682095
+      ],
+      "purpose": "One-at-a-time relative perturbation of Distance to Road by -20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Distance to Road",
+      "relative_change_before_renormalisation": -0.19999999999999996
+    },
+    {
+      "id": "criterion_5_up",
+      "weights": [
+        0.3917969265886125,
+        0.3429455512503237,
+        0.12462026843196204,
+        0.06614654148315029,
+        0.07449071224595143
+      ],
+      "purpose": "One-at-a-time relative perturbation of Distance to Road by +20% before renormalisation",
+      "status": "Diagnostic scenario; not final production parameters",
+      "changed_criterion": "Distance to Road",
+      "relative_change_before_renormalisation": 0.19999999999999996
+    }
+  ]
+}

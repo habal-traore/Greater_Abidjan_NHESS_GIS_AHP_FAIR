@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "scope": "Isolated same-machine ArcGIS3.7.3 replay with authorised local inputs and separate expected reference artifacts",
+  "downstream_reference_reproduced": true,
+  "manuscript_numeric_comparison_groups_passed": 10,
+  "flood_and_landslide_indices_and_classes_pixel_identical": true,
+  "primary_domain_pixel_identical": true,
+  "population_exposure_reproduced": true,
+  "health_exposure_reproduced": true,
+  "building_exposure_reproduced": true,
+  "population_domain_total": 5752855.922326,
+  "building_domain_records": 367666,
+  "health_domain_records": 1225,
+  "survey_presence_area_integrals_reproduced": true,
+  "documentary_integrals_reproduced": true,
+  "rainfall_raster_reproduced": true,
+  "DEM_reference_and_derivative_statistics_reproduced": true,
+  "full_historical_terrain_chain_reproduced": false,
+  "full_from_Sentinel_raw_classification_reproduced": false,
+  "classification_input_reused": true,
+  "classifier_local_package_found": true,
+  "classifier_torch_dependency_available": false,
+  "native_D8_different_cells": 182097,
+  "native_D8_differences_interior_flat_or_no_downhill_cells": 182097,
+  "native_D8_cause_established": false,
+  "fresh_routing_class_change_percent": {
+    "flood": 0.635944139582853,
+    "landslide": 0.8271914639406355
+  },
+  "reference_source_changed": false,
+  "matrices_scores_or_reference_outputs_replaced": false,
+  "independent_predictive_validation_established_by_replay": false,
+  "clean_machine_recreation": false,
+  "public_data_release_performed": false,
+  "all_source_rights_cleared": false,
+  "remaining": [
+    "Explain or explicitly accept/version the historical flat-cell D8 discrepancy; do not claim bitwise reconstruction of the entire native terrain chain",
+    "Local classified raster was an input; raw Sentinel-to-land-cover inference not rerun without matching deep-learning dependencies",
+    "Fresh-machine environment installation remains untested",
+    "Author review, source rights and final repository/archive identifiers remain pending"
+  ]
+}

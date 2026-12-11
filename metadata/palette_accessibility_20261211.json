@@ -1,0 +1,424 @@
+{
+  "method": "Local Machado et al. (2009) severity-100 matrices, linear sRGB then gamut clipping; grayscale; not a Coblis run or certification",
+  "source": "https://doi.org/10.1109/TVCG.2009.113",
+  "NHESS_guidance": "https://www.natural-hazards-and-earth-system-sciences.net/submission.html#figures-and-tables",
+  "palette_checks": {
+    "rainfall": {
+      "matplotlib_palette": "Blues",
+      "hex_colors": [
+        "#dfecf7",
+        "#b2d2e8",
+        "#68acd5",
+        "#2d7dbb",
+        "#084a91"
+      ],
+      "checks": {
+        "normal": {
+          "relative_luminance": [
+            0.8246436215570704,
+            0.614950087129905,
+            0.37151789257461176,
+            0.18715796620067285,
+            0.06991155974534118
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.11724640645533167
+        },
+        "grayscale": {
+          "relative_luminance": [
+            0.8196327702903232,
+            0.6067323442879669,
+            0.36418781303338527,
+            0.18463814566405207,
+            0.07244794292312857
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.11219020274092349
+        },
+        "protanopia": {
+          "relative_luminance": [
+            0.837184149570246,
+            0.640000459984309,
+            0.4063604554772362,
+            0.21384010346342286,
+            0.08315645296262128
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.13068365050080158
+        },
+        "deuteranopia": {
+          "relative_luminance": [
+            0.816739248498288,
+            0.5990409742573749,
+            0.3495048424384236,
+            0.1706729290818867,
+            0.06312703858443386
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.10754589049745283
+        },
+        "tritanopia": {
+          "relative_luminance": [
+            0.826437908725215,
+            0.6179898489819882,
+            0.37626526161406704,
+            0.20778863396490105,
+            0.08505153575602156
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.12273709820887949
+        }
+      }
+    },
+    "slope": {
+      "matplotlib_palette": "YlOrBr",
+      "hex_colors": [
+        "#fff7be",
+        "#fed36f",
+        "#fd9627",
+        "#d75908",
+        "#8e3104"
+      ],
+      "checks": {
+        "normal": {
+          "relative_luminance": [
+            0.9180545793618963,
+            0.6891233882873631,
+            0.42698196997436544,
+            0.21605847791765936,
+            0.0793748930946023
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.13668358482305706
+        },
+        "grayscale": {
+          "relative_luminance": [
+            0.9154697623853576,
+            0.6816622951477473,
+            0.4189511535370103,
+            0.2125149389614276,
+            0.08147732240536917
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.13103761655605842
+        },
+        "protanopia": {
+          "relative_luminance": [
+            0.8922945273624323,
+            0.6404071480914512,
+            0.35162848893567733,
+            0.15595547370694263,
+            0.054875155284885756
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.10108031842205686
+        },
+        "deuteranopia": {
+          "relative_luminance": [
+            0.9179958027239224,
+            0.7193790930903721,
+            0.47556287125650387,
+            0.25561160142799516,
+            0.0954993957886783
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.16011220563931686
+        },
+        "tritanopia": {
+          "relative_luminance": [
+            0.8913360888317388,
+            0.6449059968821134,
+            0.37825263161723416,
+            0.21356337662485655,
+            0.07853252265961286
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.1350308539652437
+        }
+      }
+    },
+    "twi": {
+      "matplotlib_palette": "Purples",
+      "hex_colors": [
+        "#f0eef5",
+        "#cbcbe3",
+        "#9c98c7",
+        "#7261ab",
+        "#4f1f8b"
+      ],
+      "checks": {
+        "normal": {
+          "relative_luminance": [
+            0.861518237693666,
+            0.6103463456464353,
+            0.33519190526605047,
+            0.14969088250697177,
+            0.04508640592236986
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.10460447658460191
+        },
+        "grayscale": {
+          "relative_luminance": [
+            0.8573965146355996,
+            0.6020961803528161,
+            0.3284978448098378,
+            0.1486494608565681,
+            0.04868520142248366
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.09996425943408445
+        },
+        "protanopia": {
+          "relative_luminance": [
+            0.8619324381281117,
+            0.616044731648137,
+            0.34144281522299225,
+            0.15386053657709553,
+            0.05195011938146843
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.1019104171956271
+        },
+        "deuteranopia": {
+          "relative_luminance": [
+            0.8614813823926915,
+            0.6072333976106357,
+            0.3320334116845891,
+            0.14802170591124375,
+            0.04913884904857603
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.09888285686266772
+        },
+        "tritanopia": {
+          "relative_luminance": [
+            0.8625947376440828,
+            0.6133302904611064,
+            0.3396249929670465,
+            0.15462980678391347,
+            0.049236018438932744
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.10539378834498073
+        }
+      }
+    },
+    "distance": {
+      "matplotlib_palette": "BuGn",
+      "hex_colors": [
+        "#e6f5f9",
+        "#b2e2d7",
+        "#63c0a0",
+        "#2e9756",
+        "#006428"
+      ],
+      "checks": {
+        "normal": {
+          "relative_luminance": [
+            0.8924121979281745,
+            0.6866850293089172,
+            0.43098981810360193,
+            0.234949575694964,
+            0.09299943913425314
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.14195013656071087
+        },
+        "grayscale": {
+          "relative_luminance": [
+            0.8891047053861252,
+            0.6791922162931541,
+            0.4229205589127245,
+            0.2307926644373958,
+            0.09447155018832498
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.1363211142490708
+        },
+        "protanopia": {
+          "relative_luminance": [
+            0.9057427472214447,
+            0.7152038499551363,
+            0.46540742869992474,
+            0.2562016718304028,
+            0.10229493255775426
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.15390673927264856
+        },
+        "deuteranopia": {
+          "relative_luminance": [
+            0.8837527302359862,
+            0.6676090615123289,
+            0.40766231407783626,
+            0.22014175489241433,
+            0.086480720049321
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.13366103484309333
+        },
+        "tritanopia": {
+          "relative_luminance": [
+            0.8931551373823253,
+            0.6857798684389917,
+            0.42851134257752366,
+            0.23305578983942982,
+            0.0942455867477039
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.13881020309172593
+        }
+      }
+    },
+    "landcover_score": {
+      "matplotlib_palette": "OrRd",
+      "hex_colors": [
+        "#fee9ca",
+        "#fdc791",
+        "#fb8a58",
+        "#df432d",
+        "#a80000"
+      ],
+      "checks": {
+        "normal": {
+          "relative_luminance": [
+            0.8356301132005506,
+            0.6388337489061109,
+            0.39342252996923005,
+            0.19935364846228226,
+            0.08301176156891642
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.11634188689336585
+        },
+        "grayscale": {
+          "relative_luminance": [
+            0.830874614393251,
+            0.6308119271998873,
+            0.3857775507198828,
+            0.19638924666119076,
+            0.08494612821341344
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.11144311844777732
+        },
+        "protanopia": {
+          "relative_luminance": [
+            0.8111725725950749,
+            0.5893959436158541,
+            0.3184332215718909,
+            0.13082634094831774,
+            0.04461727921456442
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.08620906173375333
+        },
+        "deuteranopia": {
+          "relative_luminance": [
+            0.8509119253572921,
+            0.6703165847184938,
+            0.44223481832263034,
+            0.24438537790409381,
+            0.10870770844554913
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.1356776694585447
+        },
+        "tritanopia": {
+          "relative_luminance": [
+            0.8151986540799212,
+            0.6037056023454969,
+            0.35267105341286986,
+            0.19959992354324615,
+            0.1043570199301517
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.09524290361309445
+        }
+      }
+    },
+    "susceptibility": {
+      "matplotlib_palette": "cividis_r",
+      "hex_colors": [
+        "#f3db42",
+        "#b5a86f",
+        "#7c7b78",
+        "#49536c",
+        "#002b62"
+      ],
+      "checks": {
+        "normal": {
+          "relative_luminance": [
+            0.7017011623421017,
+            0.38842309591926266,
+            0.197905051886192,
+            0.08638734471201433,
+            0.026094253613078405
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.06029309109893592
+        },
+        "grayscale": {
+          "relative_luminance": [
+            0.6944108854175375,
+            0.3808455353291005,
+            0.19499249749693492,
+            0.08816547360841032,
+            0.030267362254324342
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.05789811135408597
+        },
+        "protanopia": {
+          "relative_luminance": [
+            0.662407229165553,
+            0.3744010630490363,
+            0.19734205540287475,
+            0.09023335707658046,
+            0.03155514934347815
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.05867820773310231
+        },
+        "deuteranopia": {
+          "relative_luminance": [
+            0.7251526351005749,
+            0.3967989990618718,
+            0.19823668823853832,
+            0.08409243784677559,
+            0.024437031745645488
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.0596554061011301
+        },
+        "tritanopia": {
+          "relative_luminance": [
+            0.6761063877011487,
+            0.3843264847328165,
+            0.19771986729766083,
+            0.08752257986795318,
+            0.03291845823446184
+          ],
+          "strictly_decreasing": true,
+          "minimum_adjacent_luminance_difference": 0.05460412163349134
+        }
+      }
+    }
+  },
+  "simulated_figures": [
+    "communal_flood_susceptibility",
+    "communal_landslide_susceptibility",
+    "distance_criteria_reference",
+    "fig07_flood_reference",
+    "fig08_landslide_reference",
+    "landcover_scores_reference",
+    "rainfall_June_1991_2020_reference",
+    "terrain_criteria_reference",
+    "study_area_shapefiles",
+    "observations_by_source",
+    "revised_workflow"
+  ],
+  "visual_review_pending": false,
+  "visual_review": "All eleven complete-figure simulation sheets inspected, along with individual figures and final manuscript pages. Source shapes, numeric legends, line styles and bar hatching retained. Local simulations, not a Coblis run or certification."
+}

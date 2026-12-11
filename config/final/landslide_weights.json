@@ -1,0 +1,44 @@
+{
+  "status": "Author-adopted recalculated-matrix reference; scores/domain adopted separately; not empirical predictive validation",
+  "author_decision_date": "2026-12-04",
+  "criteria": [
+    "Slope",
+    "TWI",
+    "Land cover"
+  ],
+  "matrix": [
+    [
+      1.0,
+      1.0,
+      5.0
+    ],
+    [
+      1.0,
+      1.0,
+      7.0
+    ],
+    [
+      0.2,
+      0.14285714285714285,
+      1.0
+    ]
+  ],
+  "weights": [
+    0.43526146271025895,
+    0.48692218524814046,
+    0.07781635204160062
+  ],
+  "eigenvalue": 3.0125924771779653,
+  "ci": 0.00629623858898265,
+  "ri": 0.58,
+  "cr": 0.010855583774108018,
+  "cr_percent": 1.0855583774108017,
+  "method": "Principal right eigenvector; upper triangle preserved, reciprocal fractions exact",
+  "source": "Published Table4; lower values0.20 and0.14 interpreted as1/5 and1/7",
+  "sensitivity_versions": [
+    "manuscript_reported",
+    "saved_applied_history"
+  ],
+  "predictive_superiority_claim": false,
+  "final_model_approved": false
+}

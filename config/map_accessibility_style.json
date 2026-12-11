@@ -1,0 +1,45 @@
+{
+  "purpose": "Susceptibility map style; other quantities use notebook 41 differentiated palettes",
+  "font_family": "DejaVu Sans",
+  "legend_font_pt": 9,
+  "minimum_font_pt_at_export": 8,
+  "full_width_mm": 180,
+  "raster_dpi": 300,
+  "pdf_fonttype": 42,
+  "sequential_palette": "cividis_r",
+  "class_palette_positions": [
+    0.05,
+    0.275,
+    0.5,
+    0.725,
+    0.95
+  ],
+  "legend_inside_figure": true,
+  "text_colour": "black",
+  "legend_background": "white",
+  "legend_frame": true,
+  "numeric_class_intervals_required": true,
+  "cvd_checks": [
+    "protanomaly severity100",
+    "deuteranomaly severity100",
+    "tritanomaly severity100"
+  ],
+  "other_checks": [
+    "grayscale",
+    "final-size legibility",
+    "no clipped legend",
+    "clear source attribution",
+    "file size below 5 MB"
+  ],
+  "source": "https://www.natural-hazards-and-earth-system-sciences.net/submission.html#figures-and-tables",
+  "note": "Font-size targets are project choices, not a quoted NHESS minimum. Final manuscript scaling must preserve readability.",
+  "palette_by_quantity": {
+    "rainfall": "Blues",
+    "slope": "YlOrBr",
+    "twi": "Purples",
+    "distance": "BuGn",
+    "landcover_score": "OrRd",
+    "susceptibility": "cividis_r"
+  },
+  "current_figure_renderer": "scripts/python/differentiated_map_palettes.py"
+}

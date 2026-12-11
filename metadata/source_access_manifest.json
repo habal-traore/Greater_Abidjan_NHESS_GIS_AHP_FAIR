@@ -1,0 +1,47 @@
+{
+  "audit_date": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "population_meta",
+      "filename": "civ_general_2020_geotiff.zip",
+      "bytes": 14783899,
+      "sha256": "ad56916045fbf3533d86ce1e55fd7b6f868f83a05dae8169d089522d14d48fd8",
+      "download_url": "https://data.humdata.org/dataset/55da8db5-f23a-489d-8bf4-324fa309c87c/resource/f14b9e0e-c057-46e0-8732-30d14b9239ee/download/civ_general_2020_geotiff.zip",
+      "access": "Pinned public HDX resource, byte-verified",
+      "licence": "CC BY as stated by HDX; catalogue licence alias does not specify a version",
+      "source_page": "https://data.humdata.org/dataset/highresolutionpopulationdensitymaps-civ"
+    },
+    {
+      "source_id": "building_osm",
+      "filename": "ivory-coast-latest-free.shp(1).zip",
+      "bytes": 144454149,
+      "sha256": "093d04da2b70acab638aa8b54b1f3303fd25b7a7c62a88017a6d50695e8259c2",
+      "download_url": null,
+      "access": "Exact historical archive retained locally; no verified permanent public URL for this exact archive",
+      "licence": "ODbL-1.0; preserve OpenStreetMap attribution and applicable database conditions",
+      "source_page": "https://download.geofabrik.de/africa/ivory-coast.html"
+    },
+    {
+      "source_id": "health_osm",
+      "filename": "hotosm_civ_health_facilities_gpkg.zip",
+      "bytes": 115312,
+      "sha256": "21fc1145aa729a2d7c94cf32ad76ff779d4055d1cd2d0731278949f75c631fbd",
+      "download_url": null,
+      "access": "Exact historical archive retained locally; no verified permanent public URL for this exact archive",
+      "licence": "ODbL-1.0; preserve OpenStreetMap attribution and applicable database conditions",
+      "source_page": "https://data.humdata.org/dataset/hotosm_civ_health_facilities"
+    },
+    {
+      "source_id": "population_worldpop",
+      "filename": "civ_ppp_2020_UNadj_constrained.tif",
+      "bytes": 10554114,
+      "sha256": "fee6a64082d7ce64801f68ef91c8ebd09897bbb61c21103e113e7e9d5992ea56",
+      "download_url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_Constrained/2020/maxar_v1/CIV/civ_ppp_2020_UNadj_constrained.tif",
+      "access": "Pinned 2020 product URL; verify SHA256",
+      "licence": "CC-BY-4.0 as stated on the product page",
+      "source_page": "https://hub.worldpop.org/geodata/summary?id=49693",
+      "doi": "10.5258/SOTON/WP00683"
+    }
+  ],
+  "policy": "Never substitute current or latest OSM exports for the historical sources. Archive timestamps are not asserted as observation or OSM snapshot dates. Individual source licences are not replaced by the code licence."
+}

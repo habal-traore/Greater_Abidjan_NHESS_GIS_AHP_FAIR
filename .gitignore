@@ -1,0 +1,19 @@
+# Local inputs and all generated/private data stay outside the release.
+data/raw/**
+data/derived/**
+data/restricted/**
+!data/raw/README.txt
+!data/derived/README.txt
+!data/restricted/README.txt
+**/*.local.json
+*PRIVATE*
+**/*PRIVATE*/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.env
+*.aprx
+*.gdb/
+work/
+results/local_runs/

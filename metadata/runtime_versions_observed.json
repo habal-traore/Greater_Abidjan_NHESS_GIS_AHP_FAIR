@@ -1,0 +1,12 @@
+{
+  "python": "3.13.13",
+  "arcgis": "3.7.3",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8",
+    "IPython": "8.38.0",
+    "pyproj": "not installed in base runtime",
+    "colorspacious": "not installed in base runtime"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "input_directory": "../../data/raw/external_validation_evidence",
+  "output_directory": "../../results/tables/external_validation_research_new"
+}

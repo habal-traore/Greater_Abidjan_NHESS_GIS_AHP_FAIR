@@ -1,0 +1,18 @@
+from nhess_runtime import workspace_dir, local_path
+"""Prepare two elevation products on one projected 30 m grid; originals unchanged."""
+from pathlib import Path
+import json,math,hashlib
+import numpy as np
+from osgeo import gdal
+R=workspace_dir('NHESS_terrain_derivatives_comparison_20261210');B=R.parent;REF=B/'NHESS_DEM_reference_comparison_20261210';O=R/'calculated';O.mkdir(exist_ok=True);gdal.UseExceptions()
+report=json.loads((REF/'comparison_report_PRIVATE.json').read_text(encoding='utf-8'));source=Path(report['source_asf_path_PRIVATE']);d=gdal.Open(str(source));gt=d.GetGeoTransform();left=math.floor(gt[0]/30)*30;right=math.ceil((gt[0]+d.RasterXSize*gt[1])/30)*30;top=math.ceil(gt[3]/30)*30;bottom=math.floor((gt[3]+d.RasterYSize*gt[5])/30)*30;bounds=[left,bottom,right,top];w=round((right-left)/30);h=round((top-bottom)/30)
+def warp(p,alg,out):return gdal.Warp(str(O/out),str(p),dstSRS='EPSG:32630',outputBounds=bounds,width=w,height=h,resampleAlg=alg,outputType=gdal.GDT_Float32,dstNodata=-9999,errorThreshold=0,overviewLevel='NONE',creationOptions=['COMPRESS=LZW'])
+geoid_crop=O/'geoid2008_native_regional.tif';gdal.Translate(str(geoid_crop),str(REF/'official_downloads/us_nga_egm08_25.tif'),projWin=[-4.7,5.9,-3.2,4.9],outputSRS='EPSG:4326',creationOptions=['COMPRESS=LZW'])
+a=warp(source,'average','asf_ellipsoid_unmasked.tif');z=a.ReadAsArray().astype('float64');c=warp(REF/'calculated/copernicus_native_mosaic.vrt','bilinear','copernicus_EGM2008_unmasked.tif').ReadAsArray().astype('float64');n=warp(geoid_crop,'bilinear','geoid2008_30m.tif').ReadAsArray().astype('float64');valid=warp(REF/'calculated/asf_valid_binary.tif','average','asf_coverage_30m.tif').ReadAsArray();fraction=warp(REF/'calculated/domain_binary.tif','average','domain_fraction_30m.tif').ReadAsArray();common=(valid>=.999999)&(z!=-9999)&(c!=-9999)&(n!=-9999)&np.isfinite(z)&np.isfinite(c)
+assert common.sum()>4_000_000, 'Insufficient shared valid terrain coverage'
+def save(path,arr):
+ out=gdal.GetDriverByName('GTiff').Create(str(O/path),w,h,1,gdal.GDT_Float32,options=['COMPRESS=LZW']);out.SetGeoTransform(a.GetGeoTransform());out.SetProjection(a.GetProjection());band=out.GetRasterBand(1);band.SetNoDataValue(-9999);band.WriteArray(np.where(common,arr,-9999).astype('float32'));out=None
+for name,arr in [('asf_EGM2008.tif',z-n),('copernicus_EGM2008.tif',c),('asf_ellipsoid.tif',z),('copernicus_ellipsoid.tif',c+n)]:save(name,arr)
+np.savez_compressed(O/'comparison_support.npz',common=common,domain_fraction=fraction)
+state={'date':'2026-12-10','grid':{'crs':'EPSG:32630','cell_m':30,'bounds':bounds,'width':w,'height':h,'geotransform':a.GetGeoTransform()},'processing_cells':int(common.sum()),'primary_vertical':'EGM2008 height: ASF_h minus N2008; Copernicus unchanged vertically','alternative_vertical':'WGS84 ellipsoidal: ASF_h unchanged vertically; Copernicus_H plus N2008','resampling':{'ASF':'valid-cell average','Copernicus':'bilinear','geoid':'bilinear','domain':'area fraction'},'routing_mask':'Shared valid elevation footprint including water; land-domain mask applied only to statistics, not routing','protocol':'Fill no z-limit; planar slope degrees z-factor1 CPU; FlowDirection D8 NORMAL; unweighted FlowAccumulation DOUBLE D8; r=slope*(3.14/180); denominator=tan(r) for r>0 otherwise0.001; TWI=ln(((F+1)*30)/denominator)','source_asf_sha256':report['source_hashes']['asf'],'source_reference_manifest':str(REF/'download_manifest.json'),'AHP_changed':False,'originals_modified':False,'status':'prepared'}
+(R/'processing_manifest_PRIVATE.json').write_text(json.dumps(state,indent=2),encoding='utf-8');print(json.dumps(state,indent=2),flush=True)

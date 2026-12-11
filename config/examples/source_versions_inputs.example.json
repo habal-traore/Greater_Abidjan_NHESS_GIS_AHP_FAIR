@@ -1,0 +1,14 @@
+{
+  "records": "../../data/private/documentary_records_PRIVATE.json",
+  "output": "../../results/tables/source_versions_new",
+  "datasets": [
+    {
+      "label": "CATNAT_source",
+      "path": "../../data/raw/local/source.gdb/CATNAT_points"
+    },
+    {
+      "label": "crowdsourcing_source",
+      "path": "../../data/raw/local/source.gdb/crowdsourcing_points"
+    }
+  ]
+}

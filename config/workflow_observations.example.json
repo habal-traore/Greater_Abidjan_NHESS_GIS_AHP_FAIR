@@ -1,0 +1,10 @@
+{
+  "study_boundary": "EXTERNAL/limite_SDUGA.shp",
+  "local_units": "EXTERNAL/Communes_SDUGA.shp",
+  "water": "EXTERNAL/Lagune_GA.shp",
+  "documentary_records": "EXTERNAL/documentary_records_PRIVATE.json",
+  "hazard_decisions": "EXTERNAL/crowd_hazard_decisions.json",
+  "author_plan": "EXTERNAL/author_concordance_plan.json",
+  "survey_crossing": "EXTERNAL/sampled_responses_PRIVATE.csv",
+  "domain": "EXTERNAL/primary_terrestrial_domain.tif"
+}

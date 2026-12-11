@@ -1,0 +1,8 @@
+{
+  "study_boundary": "inputs/study_boundary.shp",
+  "local_units": "inputs/local_units.shp",
+  "water": "inputs/water.shp",
+  "official_country": "inputs/official_country.shp",
+  "official_admin1": "inputs/official_admin1.shp",
+  "official_capitals": "inputs/official_capitals.shp"
+}
