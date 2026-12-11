@@ -50,5 +50,5 @@ def audit():
             if rows and any(x.lower() in ['longitude','latitude','longitude_private','latitude_private','audit_id_private','respondent_name','phone','telephone'] for x in rows[0]):errors.append(rel+': record-level coordinate/identity columns')
         manifest.append({'path':rel,'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
     report={'files':len(manifest),'python_files':scripts,'notebooks':notebooks,'cleared_notebooks':cleared,'errors':errors,'private_inputs_used':False,'full_GIS_replay':False,'all_source_rights_cleared':False,'scientific_validation_claimed':False}
-    (ROOT/'metadata/MANIFEST_SHA256.json').write_text(json.dumps(manifest,indent=2));(ROOT/'metadata/package_checks.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2));return report
+    (ROOT/'metadata/MANIFEST_SHA256.json').write_bytes(json.dumps(manifest,indent=2).encode('utf-8'));(ROOT/'metadata/package_checks.json').write_bytes(json.dumps(report,indent=2).encode('utf-8'));print(json.dumps(report,indent=2));return report
 if __name__=='__main__':sys.exit(bool(audit()['errors']))

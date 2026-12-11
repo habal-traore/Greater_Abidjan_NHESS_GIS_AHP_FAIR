@@ -466,8 +466,8 @@
   },
   {
     "path": "metadata/code_preparation_lineage.json",
-    "bytes": 33199,
-    "sha256": "c92741165ec9c4a101e8ba55d5b6f7b03f8a43bda38e2dc348049d592d68782a"
+    "bytes": 32637,
+    "sha256": "306c3abf15d9e5facf68db959d462a8dcefa435fa046203ff7388de0f716ef4a"
   },
   {
     "path": "metadata/communal_comparison_summary_20261211.json",
@@ -1006,8 +1006,8 @@
   },
   {
     "path": "scripts/verify_package.py",
-    "bytes": 3899,
-    "sha256": "d655ba8362463f4580716c44b41ea4f27555ab3b3eb873ef3f9585ae42b52e97"
+    "bytes": 3933,
+    "sha256": "20de15e61689fd2172dc686f0c0f0f67e8172f922a5d73e840fbd1ef9befd30f"
   },
   {
     "path": "scripts/workflows/NHESS_AHP_justification_20261210/audit_AHP_rationale.py",
